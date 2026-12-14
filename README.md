@@ -1,35 +1,28 @@
-<div align="center">
+<h1 align="center">watson · Backend Engineer &amp; Game Developer</h1>
 
-# Watson · AI Product Builder
+<p align="center">
+  <a href="https://zuomian726.github.io/">English</a> |
+  <a href="https://zuomian726.github.io/?lang=de">Deutsch</a> |
+  <a href="https://zuomian726.github.io/?lang=es">Español</a> |
+  <a href="https://zuomian726.github.io/?lang=fr">Français</a> |
+  <a href="https://zuomian726.github.io/?lang=ja">日本語</a> |
+  <a href="https://zuomian726.github.io/?lang=ko">한국어</a> |
+  <a href="https://zuomian726.github.io/?lang=pt">Português</a> |
+  <a href="https://zuomian726.github.io/?lang=ru">Русский</a> |
+  <a href="https://zuomian726.github.io/?lang=zh">中文</a>
+</p>
 
-**AI-native products · GEO / SEO · Automation**
+I’m a veteran programmer from China with a soft spot for retro games. I started out writing every line by hand. These days I’m hooked on AI-assisted web coding.
 
-[GitHub](https://github.com/zuomian726) · [Documentation Center](https://zuomian726.github.io)
+[Visit my portfolio](https://zuomian726.github.io/) · [Play Star Dash](https://zuomian726.github.io/#arcade)
 
-</div>
+## Games
 
-## What I Build
-
-- **AI-native workflows** — turn complex work into reliable, reusable tools.
-- **GEO / SEO systems** — monitor search visibility, crawler signals, and answer-engine readiness.
-- **Automation & developer experience** — make technical tools easier to adopt and maintain.
-
-## Selected Work
-
-| Project | Focus |
+| Game | What’s waiting for you |
 | --- | --- |
-| [Codex + DeepSeek for Mac](https://github.com/zuomian726/codex-deepseek) | A beginner-friendly setup for using DeepSeek with Codex on macOS. |
-| [Codex + DeepSeek for Windows](https://github.com/zuomian726/codex-deepseek-for-windows) | Windows setup guide and tooling for the same workflow. |
-| [Design PPT](https://github.com/zuomian726/design-ppt) | An agent skill for polished, brand-consistent presentations. |
-| [SEO GEO Report Builder](https://github.com/zuomian726/seo-geo-report-builder) | Reusable monitoring dashboard for SEO and answer-engine visibility. |
-| [GEO SOP](https://github.com/zuomian726/geo-sop) | Multi-platform AI answer collection, screenshots, and citation capture. |
-| [AIVA Strategy Report Builder](https://github.com/zuomian726/aiva-strategy-report-builder) | A reusable skill for turning strategy material into polished reports. |
+| [After School · 放学以后](https://zuomian726.github.io/after-school/?lang=en) | Four years at Maplewood High. Who are you waiting for when the bell rings at three? [Get the demo](https://zuomian726.github.io/after-school/?lang=en#downloads) |
+| [Mengzi Story · 萌子物语](https://zuomian726.github.io/mengzi-story/?lang=en) | Eight stages, 24 friends, and a playground full of zombies. [Play in your browser](https://zuomian726.github.io/mengzi-story/play/) |
+| [Rotten Academy · 不良学院](https://zuomian726.github.io/#academy) | A key to room 407 and three new roommates. [Preview screenshots](https://zuomian726.github.io/#academy) · **Coming Soon** |
+| [Star Dash · 追星夜跑](https://zuomian726.github.io/#arcade) | Three hearts, 45 seconds and a skyline full of stars. Move with the arrow keys or drag on the game screen. |
 
-## Principles
-
-**Useful over flashy.**  
-Build tools people can actually use, understand, and extend.
-
----
-
-<sub>Focused on practical AI, growth infrastructure, and thoughtful developer tooling.</sub>
+The portfolio is served from the repository root. The mini game stores only its best score and audio preference in your browser.

@@ -1,86 +1,151 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>watson的文档中心</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/themes/prism-tomorrow.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5.2.0/github-markdown.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0d1a">
+  <title>watson · Backend Engineer &amp; Game Developer</title>
+  <meta name="description" content="I’m a veteran programmer from China and a retro game fan. I started out writing every line of code by hand. These days I’m hooked on AI-assisted web coding.">
+  <link rel="canonical" href="https://zuomian726.github.io/">
+  <meta property="og:title" content="watson · Backend Engineer &amp; Game Developer">
+  <meta property="og:image" content="https://zuomian726.github.io/assets/watson.webp">
+  <meta property="og:description" content="A developer from China with a soft spot for retro games. Explore After School, Mengzi Story and Rotten Academy.">
+  <link rel="icon" href="assets/w.svg">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio.js"></script>
+  <script defer src="arcade.js"></script>
 </head>
-<body>
-    <div class="main-container">
-        <nav class="nav-menu">
-            <div class="logo">watson的文档中心</div>
-            <div class="search-container">
-                <input type="text" id="searchInput" placeholder="搜索文档...">
-            </div>
-        </nav>
-
-        <div class="hero-section">
-            <h1 class="animate__animated animate__fadeIn">欢迎来到Watson的文档中心</h1>
-            <p class="animate__animated animate__fadeIn animate__delay-1s">在这里，您可以找到所有需要的技术文档和指南</p>
-        </div>
-
-        <div class="docs-grid">
-            <div class="doc-card animate__animated animate__fadeInUp">
-                <div class="doc-icon">📝</div>
-                <h3>Markdown 手册</h3>
-                <p>学习 Markdown 语法和最佳实践</p>
-                <a href="markdown-manual.md" class="doc-link">查看文档</a>
-            </div>
-
-            <div class="doc-card animate__animated animate__fadeInUp animate__delay-1s">
-                <div class="doc-icon">🔄</div>
-                <h3>Git 手册</h3>
-                <p>掌握 Git 版本控制系统</p>
-                <a href="git-manual.md" class="doc-link">查看文档</a>
-            </div>
-
-            <div class="doc-card animate__animated animate__fadeInUp animate__delay-2s">
-                <div class="doc-icon">🐧</div>
-                <h3>Linux 手册</h3>
-                <p>Linux 系统使用指南</p>
-                <a href="linux-manual.md" class="doc-link">查看文档</a>
-            </div>
-
-            <div class="doc-card animate__animated animate__fadeInUp animate__delay-3s">
-                <div class="doc-icon">🔄</div>
-                <h3>GitHub Actions 手册</h3>
-                <p>自动化工作流程指南</p>
-                <a href="github-actions-manual.md" class="doc-link">查看文档</a>
-            </div>
-
-            <div class="doc-card animate__animated animate__fadeInUp animate__delay-4s">
-                <div class="doc-icon">📜</div>
-                <h3>开源协议使用手册</h3>
-                <p>开源许可证选择与使用指南</p>
-                <a href="open-source-license-manual.md" class="doc-link">查看文档</a>
-            </div>
-
-            <div class="doc-card animate__animated animate__fadeInUp animate__delay-5s">
-                <div class="doc-icon">📘</div>
-                <h3>TypeScript 手册</h3>
-                <p>TypeScript 语法和最佳实践指南</p>
-                <a href="typescript-manual.md" class="doc-link">查看文档</a>
-            </div>
-
-            <div class="doc-card animate__animated animate__fadeInUp animate__delay-6s">
-                <div class="doc-icon">🤖</div>
-                <h3>Ollama 手册</h3>
-                <p>本地大语言模型运行框架使用指南</p>
-                <a href="ollama-manual.md" class="doc-link">查看文档</a>
-            </div>
-        </div>
+<body id="top">
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="pad" viewBox="0 0 26 20">
+      <path fill="currentColor" d="M5 2h16v2h2v3h1v5h1v5h-2v2h-4v-2h-2v-2H9v2H7v2H3v-2H1v-5h1V7h1V4h2Z"/>
+      <path fill="var(--pad-ink,#15162c)" d="M6 6h2v2h2v2H8v2H6v-2H4V8h2zm10 3h3v3h-3zm3-3h3v3h-3z"/>
+    </symbol>
+    <symbol id="external" viewBox="0 0 18 18"><path d="M4 14 14 4M4 4h10v10" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+    <symbol id="earth" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.5" ry="8.5"/><path d="M2 10h16"/></g></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/w.svg" alt="" width="34" height="34">watson</a>
+      <nav>
+        <a href="#about" data-key="about">About</a>
+        <a href="#games" data-key="games">Games</a>
+        <a href="#photos" data-key="photos">Off screen</a>
+        <a href="#arcade" data-key="arcade">Mini game</a>
+      </nav>
+      <div class="langbox">
+        <button id="language" aria-expanded="false" aria-controls="choices"><svg><use href="#earth"/></svg><span>English</span><i></i></button>
+        <div id="choices" hidden></div>
+      </div>
     </div>
-
-    <canvas id="particles-canvas"></canvas>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/prism.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/components/prism-markdown.min.js"></script>
-    <script src="script.js"></script>
-    <script src="markdown-viewer.js"></script>
+  </header>
+  <main>
+    <section class="hero" id="about">
+      <div class="scene" aria-hidden="true">
+        <img src="assets/watson.webp" alt="" width="1254" height="1254" fetchpriority="high">
+      </div>
+      <div class="wrap">
+        <div class="copy">
+          <p class="hello"><span aria-hidden="true"></span><span data-key="hello">Hi, I’m</span></p>
+          <h1><img src="assets/name.svg" alt="watson"></h1>
+          <h2><span data-key="backend">Backend Engineer</span><i></i><span data-key="developer">Game Developer</span></h2>
+          <p class="intro" data-key="bio">I’m a veteran programmer from China and a retro game fan. I started out writing every line of code by hand. These days I’m hooked on AI-assisted web coding.</p>
+          <div class="ctas">
+            <a href="#games" class="button main"><svg><use href="#pad"/></svg><span data-key="explore">Explore games</span></a>
+            <a class="button outline" href="#arcade"><span aria-hidden="true">★</span><span data-key="arcade">Mini game</span></a>
+            <a class="profile" href="https://github.com/zuomian726">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap games" id="games">
+      <h2><svg><use href="#pad"/></svg><span data-key="games">Games</span></h2>
+      <div class="collection">
+        <article>
+          <a class="art" href="assets/after-school.mp4" data-film="school">
+            <img src="assets/after-school.webp" alt="Maplewood High" width="1280" height="720">
+            <span class="watch"><i></i><span data-key="watch">Gameplay</span><time>1:00</time></span>
+          </a>
+          <div class="details">
+            <p class="category"><span data-key="life">School life sim</span> <b>·</b> Godot</p>
+            <h3><a data-dest="school" href="/after-school/"><span data-key="school">After School</span><svg><use href="#external"/></svg></a></h3>
+            <p class="desc" data-key="schoolText">On day one, you pick a window seat on the school bus. A term later, you look straight to the back row. Four years at Maplewood High, and every day at three you get to decide where to go and who to wait for.</p>
+            <div class="links">
+              <a class="button main" data-dest="school" href="/after-school/#downloads"><span data-key="download">Get the demo</span> ↓</a>
+              <a data-dest="school" href="/after-school/" data-key="project">Game page</a>
+              <a href="https://github.com/zuomian726/after-school">GitHub <svg><use href="#external"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <a class="art" href="/mengzi-story/media/preview.mp4" data-film="mengzi">
+            <img src="assets/mengzi.webp" alt="萌子物语" width="1280" height="720">
+            <span class="watch"><i></i><span data-key="watch">Gameplay</span><time>0:36</time></span>
+          </a>
+          <div class="details">
+            <p class="category"><span data-key="action">Pixel survival</span> <b>·</b> JavaScript / Canvas</p>
+            <h3><a data-dest="mengzi" href="/mengzi-story/"><span data-key="mengzi">Mengzi Story</span><svg><use href="#external"/></svg></a></h3>
+            <p class="desc" data-key="mengziText">“I’ll be right back,” said your teacher. Three readings later, she’s still missing. The playground is crawling with zombies! Rescue 24 friends across eight stages with a little help from flying book pages and a packed lunch.</p>
+            <div class="links">
+              <a class="button main" href="/mengzi-story/play/"><i></i><span data-key="play">Play now</span></a>
+              <a id="wechat" href="assets/wechat.jpg" data-key="scan">WeChat</a>
+              <a data-dest="mengzi" href="/mengzi-story/" data-key="project">Game page</a>
+              <a href="https://github.com/zuomian726/mengzi-story">GitHub <svg><use href="#external"/></svg></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <article class="upcoming" id="academy">
+        <div class="details">
+          <div class="soon"><i></i> Coming Soon</div>
+          <h3 data-key="academy">Rotten Academy</h3>
+          <p class="desc" data-key="academyText">Your first day. Two hundred yuan from Mum, a keycard for room 407 and a photo with your three new roommates. Three years from now, will all four of you be in the graduation picture?</p>
+          <div id="stills"></div>
+        </div>
+        <a id="featured" href="assets/academy-1.webp" data-gallery="academy">
+          <img src="assets/academy-1.webp" loading="lazy" width="1280" height="720" alt="Rotten Academy">
+          <span aria-hidden="true">⤢</span>
+        </a>
+      </article>
+    </section>
+    <section class="wrap arcade" id="arcade">
+      <div class="instructions">
+        <p class="category">★　<span data-key="arcade">Mini game</span>　/　45 s</p>
+        <h2 data-key="runner">Star Dash</h2>
+        <p class="desc" data-key="rules">Take pixel watson for a night run. Move with ← → or drag to catch golden stars and dodge red meteors. Three hearts, 45 seconds. How many stars can you bring home?</p>
+        <div class="arcadeActions"><button id="start" class="button main">▶ Start</button><button id="sound" aria-pressed="false">Sound off</button></div>
+        <p id="best"></p>
+      </div>
+      <div id="console"><canvas id="runGame" width="384" height="216" tabindex="0" aria-label="Star Dash"></canvas>
+        <div id="status" aria-live="polite"></div>
+      </div>
+    </section>
+    <section class="wrap moments" id="photos">
+      <div>
+        <h2><span aria-hidden="true">✦</span><span data-key="photos">Off screen</span></h2>
+        <p data-key="lifeText">Tank top or winter jacket, the sunglasses never miss a day.</p>
+      </div>
+      <div class="prints">
+        <a href="assets/outside-1.jpg" data-gallery="photos"><img src="assets/outside-1.jpg" loading="lazy" width="1280" height="1544" alt="watson · 01"></a>
+        <a href="assets/outside-2.jpg" data-gallery="photos"><img src="assets/outside-2.jpg" loading="lazy" width="1280" height="1706" alt="watson · 02"></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a href="#top" class="brand"><img src="assets/w.svg" width="26" height="26" alt="">watson ↑</a>
+      <div id="languages" aria-label="Languages"></div>
+      <a href="https://github.com/zuomian726">GitHub ↗</a>
+    </div>
+  </footer>
+  <dialog>
+    <div class="dialogBar"><strong id="caption"></strong><button id="close" aria-label="Close">×</button></div>
+    <video controls playsinline preload="none" hidden></video>
+    <div id="lightbox" hidden>
+      <img id="large" alt="">
+      <div class="paging"><button id="prev" aria-label="Previous">←</button><output></output><button id="next" aria-label="Next">→</button></div>
+    </div>
+    <figure hidden><img src="assets/wechat.jpg" width="430" height="430" alt="WeChat"><figcaption data-key="how">Scan with WeChat or press and hold the code inside WeChat.</figcaption></figure>
+  </dialog>
 </body>
 </html>
