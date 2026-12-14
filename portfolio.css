@@ -8,15 +8,16 @@ a:focus-visible,button:focus-visible{outline:3px solid #fcb871;outline-offset:4p
 svg{display:block;width:1em;height:1em;flex:none}
 .symbols,[hidden]{display:none!important}
 .wrap{width:min(1160px,88%);margin:auto}
-.bar,nav,nav a,.brand,#language,.ctas,.button,.hero h2,.hello,.games h2,.moments h2,h3 a,.links,.links a,.watch,.soon,.foot,#languages,.dialogBar,.paging{display:flex;align-items:center}
+.bar,nav,nav a,.brand,#language,.profile,.button,.hero h2,.hello,.games h2,.moments h2,h3 a,.links,.links a,.watch,.soon,.foot,#languages,.dialogBar,.paging{display:flex;align-items:center}
 header{position:relative;z-index:2;background:#0c0e1e;border-bottom:1px solid #ffffff16}
 .bar{justify-content:space-between;min-height:76px;gap:26px}
 .brand{gap:11px;font-size:23px;font-weight:850;letter-spacing:-1px}
 nav{gap:clamp(22px,3vw,44px);margin-left:auto}
 nav a,#language,.foot{font-size:15px;font-weight:600;color:var(--light)}
-nav a{gap:5px}
-nav a svg{width:.82em;height:.82em}
-nav a:hover,#language:hover,.foot a:hover,.links a:not(.button):hover,h3 a:hover{color:var(--accent)}
+.profile:hover,nav a:hover,#language:hover,.foot a:hover,.links a:not(.button):hover,h3 a:hover{color:var(--accent)}
+.profile{gap:7px;min-height:44px;font-weight:650;font-size:15px}
+.profile svg:first-child{width:20px;height:20px}
+.profile svg:last-child{width:13px;height:13px;margin-left:-4px}
 .langbox{position:relative}
 #language{gap:9px;border-left:1px solid var(--border);padding-left:25px;min-height:27px}
 #language svg{font-size:18px}
@@ -38,16 +39,14 @@ h1 img{width:min(87%,452px);margin:9px 0 24px}
 .hero h2 i{width:6px;height:6px;background:var(--accent);flex:none}
 .intro,.desc,.moments p{color:var(--light);font-size:17px;line-height:1.82}
 .intro{margin:18px 0 28px;max-width:min(95%,520px);color:#d5d5e7;text-wrap:pretty}
-.intro a,.replay{display:inline-block;color:#ffac86;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffac8688;font-weight:700}
-.intro a:hover,.replay:hover{color:#fff2d9;text-decoration-color:currentColor}
-.ctas{gap:16px;flex-wrap:wrap}
+.intro a{display:inline-block;color:#ffac86;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffac8688;font-weight:700}
+.intro a:hover{color:#fff2d9;text-decoration-color:currentColor}
+.ctas{display:flex}
 .button{font-size:16px;justify-content:center;gap:10px;font-weight:700;padding:0 22px;min-height:50px;border-radius:9px;transition:transform .18s,background .18s}
 .button:hover{transform:translateY(-3px)}
 .button.main{background:var(--accent);color:#191526;box-shadow:inset 0 2px #ffb68d,0 4px #aa4b4e}
 .button.main:hover{background:#ffac80}
 .button.main svg{width:24px;height:21px}
-.outline{border:1px solid #8685a8;background:#11142c90}
-.outline:hover{background:#2b2c4c}
 .games{padding:48px 0 0;scroll-margin-top:10px}
 .games h2,.moments h2{font-weight:800;font-size:clamp(26px,2.3vw,34px);gap:15px;letter-spacing:-.025em}
 .games h2 svg{width:35px;height:31px;color:var(--accent)}
@@ -86,17 +85,13 @@ h3 svg{font-size:18px;color:var(--dim)}
 #stills [aria-pressed=true],#stills button:hover{border-color:var(--accent)}
 .moments{margin-block:60px 50px;scroll-margin-top:26px;padding:48px 5%;display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,31%);align-items:center;gap:7%;background:radial-gradient(ellipse at 76% 34%,#323459,transparent 65%),linear-gradient(128deg,#242744,#18192e);border-radius:18px}
 .moments h2{line-height:1.22;text-wrap:balance}
-.moments h2 span:first-child,.replay span:first-child{color:var(--accent)}
+.moments h2 span:first-child{color:var(--accent)}
 .moments p{margin-top:18px;line-height:1.72;color:#dddff0;overflow-wrap:anywhere;text-wrap:pretty}
-.moments [data-key=storyHint]{color:#ffcf91;font-weight:650}
-.keepsake{position:relative;max-width:324px}
+.keepsake{position:relative;scroll-margin-top:35vh;max-width:324px}
 #coin{position:absolute;left:-30px;bottom:12%;display:grid;place-items:center;width:48px;height:48px;transform:rotate(-12deg);transition:transform .2s}
-#coin svg{width:32px;height:36px;filter:drop-shadow(0 3px 0 #22153570)}
-#coin:hover,#coin:focus-visible,#coin[aria-expanded=true]{transform:translate(-6px,-5px) rotate(5deg)}
-#coin[aria-expanded=true] svg{filter:drop-shadow(0 0 9px #ffc84b)}
-#coin-note{text-align:center;font-size:16px;line-height:1.45;color:#ffe694;position:absolute;top:calc(100% + 32px);width:100%;text-wrap:balance}
+#coin svg{width:24px;height:27px;filter:drop-shadow(0 3px 0 #22153570)}
+#coin:hover,#coin:focus-visible{transform:translate(-6px,-5px) rotate(5deg)}
 .portrait{position:relative;min-width:0}
-.replay{margin-top:22px}
 .print{display:block;max-width:324px;padding:9px 9px 0;background:#fff3db;box-shadow:0 9px 20px #07081b73;transform:rotate(4deg);transition:transform .25s}
 .print:hover{transform:rotate(0) scale(1.025)}
 .print img{width:100%}
@@ -114,8 +109,8 @@ body:has(dialog[open]){overflow:hidden}
 .dialogBar,.paging{justify-content:space-between;gap:22px}
 .dialogBar{margin-bottom:12px}
 .paging{margin-top:12px;justify-content:center}
-dialog button{width:38px;height:36px;border-radius:9px;font-size:23px;background:#343653}
-dialog button:hover{background:#565b83}
+:is(.dialogBar,.paging) button{flex:none;width:38px;height:36px;border-radius:9px;font-size:23px;background:#343653}
+:is(.dialogBar,.paging) button:hover{background:#565b83}
 video{width:min(1050px,85vw);max-height:70dvh;background:#000}
 #large,figure img{max-height:69dvh;width:auto;object-fit:contain;margin:auto}
 figure{max-width:430px;text-align:center}
@@ -141,7 +136,6 @@ figcaption{font-size:15px;margin-top:12px;line-height:1.5}
  .copy{padding-block:46px 80px}
  .intro{font-size:16px}
  .button{padding-inline:16px}
- .ctas{gap:12px}
  .collection{gap:16px}
  .upcoming{grid-template-columns:1fr}
  .upcoming .details{display:contents}
@@ -154,7 +148,7 @@ figcaption{font-size:15px;margin-top:12px;line-height:1.5}
 @media(max-width:720px){
  .bar{gap:10px}
  nav{gap:16px}
- nav a, #language{font-size:14px}
+ nav a,.profile,#language{font-size:14px}
  .brand{font-size:19px;gap:7px}
  .brand img{width:28px;height:28px}
  .copy{width:100%;padding:clamp(198px,51vw,318px) 0 48px}
@@ -172,8 +166,6 @@ figcaption{font-size:15px;margin-top:12px;line-height:1.5}
  .moments h2{align-items:baseline;gap:9px}
  .moments p{font-size:16px;margin-top:16px}
  .portrait{justify-self:center;width:min(80%,260px)}
- #coin-note{position:static;margin-top:26px}
- #coin-note:empty{margin-top:0}
  .print{padding:6px 6px 0}
  .print span{font-size:16px}
  .watch{bottom:10px;right:10px;font-size:13px}
@@ -183,7 +175,8 @@ figcaption{font-size:15px;margin-top:12px;line-height:1.5}
 @media(max-width:620px){
  nav{display:none}
  .bar{min-height:60px}
- #language{border:0}
+ .profile{margin-left:auto}
+ #language{padding-left:10px;min-height:32px;gap:7px}
  #choices{right:0;top:calc(100% + 12px)}
  .links{font-size:14px}
  .links .button{font-size:14px;min-height:39px}
@@ -193,32 +186,48 @@ figcaption{font-size:15px;margin-top:12px;line-height:1.5}
  .details,.upcoming{padding:18px 16px 23px}
  #stills{gap:4px}
 }
+@media(max-width:390px){
+ .bar{gap:8px}
+ .profile{gap:5px}
+ .profile svg:last-child,#language svg{display:none}
+ .profile svg:first-child{width:17px;height:17px}
+ #language{padding-left:8px}
+}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-.profile{font-size:15px;font-weight:650;padding:10px 4px;color:#e8e6f8}
-.profile:hover{color:var(--accent)}
-.arcade{margin-top:44px;display:grid;grid-template-columns:36% minmax(0,1fr);gap:5%;align-items:center;padding:36px 3%;border:1px solid #494068;border-radius:16px;background:radial-gradient(ellipse at 100% 0%,#422f52,transparent 70%),#181932}
-.arcade .category{color:#ffbe75;font-family:monospace;font-size:16px}
-.arcade h2{font-size:clamp(26px,2.5vw,36px);margin:13px 0}
-.arcadeActions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#nightRun{width:min(656px,94vw);padding:20px;background:linear-gradient(145deg,#282748,#17182d 65%)}
+#nightRun .dialogBar{margin-bottom:19px}
+#nightTitle{font-size:22px;letter-spacing:-.02em}
+.reward{display:block;font-size:14px;color:#ffda87;margin-top:4px}
+.arcadeActions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:22px}
 .arcadeActions button{font-size:15px;min-height:42px}
 #sound{color:var(--light);font-weight:600}
 #sound[aria-pressed=true]{color:#8aebcf}
-#best{font-size:14px;letter-spacing:.04em;color:#cfc5e9;font-weight:700;margin-top:21px}
+#best{margin-left:auto;font-size:14px;color:#ffda87;font-weight:700}
+#nightRules{font-size:15px;color:var(--light);line-height:1.55;margin-top:16px;text-wrap:pretty}
 #console{position:relative;isolation:isolate;border-radius:10px;overflow:hidden;box-shadow:0 0 0 4px #0f1025,0 0 0 6px #524566,0 10px #09091a}
 #console:focus-within{outline:2px solid var(--accent);outline-offset:6px}
 #runGame{display:block;image-rendering:pixelated;width:100%;height:auto;touch-action:pan-y;outline:0}
 #runGame.active{touch-action:none;cursor:crosshair}
 #status{position:absolute;inset:0;display:grid;place-content:center;text-align:center;white-space:pre-line;background:#0f12285e;pointer-events:none;color:#fff6d7;font-size:clamp(15px,1.6vw,24px);font-weight:850;text-shadow:2px 3px #211930;line-height:1.5}
 #status:empty{display:none}
-@media(max-width:860px){
- .arcade{grid-template-columns:1fr;padding:24px 18px;gap:25px}
- .instructions{display:contents}
- #console{grid-row:4}
- .arcade{row-gap:13px}
- .arcade h2,.arcade .desc,#best{margin:0}
- .arcadeActions{margin-top:14px}
- .arcadeActions .main{flex:1}
- .profile{font-size:14px}
+@media(max-width:520px){
+ #nightRun{padding:15px}
+ #nightTitle{font-size:19px}
+ .arcadeActions{gap:6px 12px}
+ .arcadeActions button,#best{font-size:13px}
+ .arcadeActions .main{padding-inline:12px}
+ #nightRules{font-size:14px}
 }
-@media(max-width:460px){.profile{display:none}.ctas{gap:13px}.button{padding-inline:14px}}
+@media(max-height:600px) and (min-aspect-ratio:4/3){
+ #nightRun[open]{display:grid;width:min(94vw,calc(150dvh + 220px));grid-template-columns:minmax(0,1fr) clamp(164px,26vw,235px);align-items:center;gap:10px 22px;padding:15px}
+ #nightRun .dialogBar{grid-column:2;gap:5px;margin:0}
+ #nightTitle{font-size:17px}
+ .reward{display:none}
+ #console{grid-column:1;grid-row:1/4;max-width:153dvh}
+ .arcadeActions{gap:5px 12px;margin:0}
+ .arcadeActions button{min-height:35px;font-size:13px}
+ .arcadeActions .main{padding-inline:10px}
+ #best{font-size:13px;margin:4px 0 0}
+ #nightRules{margin:0;font-size:13px;line-height:1.4}
+}

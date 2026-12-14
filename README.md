@@ -14,7 +14,7 @@
 
 I’m an old-school programmer with a soft spot for retro games. I used to scour every corner of a map for secrets. Now I get to hide them. [Read my story](https://zuomian726.github.io/#story)
 
-[Visit my portfolio](https://zuomian726.github.io/) · [Play Star Dash](https://zuomian726.github.io/#arcade)
+[Visit my portfolio](https://zuomian726.github.io/) · [GitHub @zuomian726](https://github.com/zuomian726)
 
 ## Games
 
@@ -23,6 +23,3 @@ I’m an old-school programmer with a soft spot for retro games. I used to scour
 | [After School · 放学以后](https://zuomian726.github.io/after-school/?lang=en) | Four years at Maplewood High. Who are you waiting for when the bell rings at three? [Get the demo](https://zuomian726.github.io/after-school/?lang=en#downloads) |
 | [Mengzi Story · 萌子物语](https://zuomian726.github.io/mengzi-story/?lang=en) | Eight stages, 24 friends, and a playground full of zombies. [Play in your browser](https://zuomian726.github.io/mengzi-story/play/) |
 | [Rotten Academy · 不良学院](https://zuomian726.github.io/#academy) | A key to room 407 and three new roommates. [Preview screenshots](https://zuomian726.github.io/#academy) · **Coming Soon** |
-| [Star Dash · 追星夜跑](https://zuomian726.github.io/#arcade) | Three hearts, 45 seconds and a skyline full of stars. Move with the arrow keys or drag on the game screen. |
-
-The portfolio is served from the repository root. The mini game stores only its best score and audio preference in your browser.

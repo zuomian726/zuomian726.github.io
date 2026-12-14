@@ -2,6 +2,25 @@
 
 // Star Dash · no requests, no accounts. Only the high score and audio setting stay on this device.
 ;(() => {
+  const panel = $('#nightRun'), coin = $('#coin')
+  let game
+  coin.setAttribute('aria-label', languages[lang].coinPick)
+  coin.hidden = false
+  coin.addEventListener('click', () => {
+    if (panel.open) return
+    game ||= prepareGame(panel)
+    panel.showModal()
+    game.resume()
+  })
+  $('#exitRun').onclick = () => panel.close()
+  panel.addEventListener('close', () => {
+    if (panel.open) return
+    game.freeze()
+    coin.focus({preventScroll:true})
+  })
+})()
+
+function prepareGame(panel) {
 const messages = {
   en: ['Star Dash','Take pixel watson for a night run. Move with ← → or drag to catch golden stars and dodge red meteors. Three hearts, 45 seconds. How many stars can you bring home?', 'Start','Pause','Resume','Play again','Sound off','Sound on','Best','Time’s up!','Game over'],
   zh: ['追星夜跑','操控像素版的 watson 夜跑。按 ← → 或用手指左右拖动，接住金星，躲开红色陨石。三颗心，45 秒，能带多少星光回家？','开始游戏','暂停','继续','再跑一次','声音关','声音开','最高纪录','时间到！','下次再战！'],
@@ -15,8 +34,9 @@ const messages = {
 }
 const t=messages[lang], canvas=$('#runGame'),ctx=canvas.getContext('2d')
 const start=$('#start'), sound=$('#sound'), status=$('#status')
-$('[data-key=runner]').textContent = canvas.ariaLabel = t[0]
-$('[data-key=rules]').textContent=t[1]
+$('#nightTitle').textContent = t[0]
+canvas.setAttribute('aria-label',t[0])
+$('#nightRules').textContent=t[1]
 let best=0, audio=false, ac
 try{best=Math.max(0,Number(localStorage.getItem('watson.star.best'))||0);audio=localStorage.getItem('watson.star.sound')==='1'}catch{}
 function store(k,v){try{localStorage.setItem('watson.star.'+k,String(v))}catch{}}
@@ -142,11 +162,10 @@ function activate(){
  }
  state='play';unlock();tone(440)
  last=performance.now();sync();id=requestAnimationFrame(frame)
- const b=canvas.getBoundingClientRect()
- if(b.top<0||b.bottom>innerHeight)canvas.scrollIntoView({block:'center',behavior:'instant'})
  canvas.focus({preventScroll:true})
 }
 function frame(now){
+ if(!panel.open){freeze();return}
  if(state!=='play')return
  const dt=Math.max(0,Math.min(.05,(now-last)/1000))
  last=now;elapsed=Math.min(45,elapsed+dt);shield=Math.max(0,shield-dt)
@@ -199,10 +218,6 @@ canvas.onpointermove=e=>{if(canvas.hasPointerCapture(e.pointerId))move(e)}
 canvas.onlostpointercapture=()=>{target=null}
 window.addEventListener('blur',freeze)
 document.addEventListener('visibilitychange',()=>{if(document.hidden)freeze()})
-if(window.IntersectionObserver)new IntersectionObserver(entries=>{
- if(entries[0].intersectionRatio<.25)freeze()
-},{threshold:.25}).observe(canvas)
-dialog.addEventListener('toggle',()=>{if(dialog.open)freeze()})
 portrait.addEventListener('load',render)
-sync()
-})()
+return {freeze, resume(){if(state!=='play')activate()}}
+}
