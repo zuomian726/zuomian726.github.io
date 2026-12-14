@@ -12,7 +12,7 @@
   <a href="https://zuomian726.github.io/?lang=zh">中文</a>
 </p>
 
-I’m a veteran programmer from China with a soft spot for retro games. I started out writing every line by hand. These days I’m hooked on AI-assisted web coding.
+I’m an old-school programmer with a soft spot for retro games. I got my start in PHP. Lately I’ve been so hooked on vibe coding that I’ve put my pixel self in a game. [Read my story](https://zuomian726.github.io/#story)
 
 [Visit my portfolio](https://zuomian726.github.io/) · [Play Star Dash](https://zuomian726.github.io/#arcade)
 

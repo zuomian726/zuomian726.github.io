@@ -38,6 +38,8 @@ h1 img{width:min(87%,452px);margin:9px 0 24px}
 .hero h2 i{width:6px;height:6px;background:var(--accent);flex:none}
 .intro,.desc,.moments p{color:var(--light);font-size:17px;line-height:1.82}
 .intro{margin:18px 0 28px;max-width:min(95%,520px);color:#d5d5e7;text-wrap:pretty}
+.intro a,.replay{display:inline-block;color:#ffac86;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffac8688;font-weight:700}
+.intro a:hover,.replay:hover{color:#fff2d9;text-decoration-color:currentColor}
 .ctas{gap:16px;flex-wrap:wrap}
 .button{font-size:16px;justify-content:center;gap:10px;font-weight:700;padding:0 22px;min-height:50px;border-radius:9px;transition:transform .18s,background .18s}
 .button:hover{transform:translateY(-3px)}
@@ -82,14 +84,17 @@ h3 svg{font-size:18px;color:var(--dim)}
 #stills button{padding:3px;border:2px solid transparent;border-radius:7px}
 #stills img{width:100%;aspect-ratio:16/9;border-radius:3px}
 #stills [aria-pressed=true],#stills button:hover{border-color:var(--accent)}
-.moments{margin-block:72px 50px;padding:48px 5% 49px;display:flex;align-items:center;justify-content:space-between;gap:5%;background:radial-gradient(ellipse at 76% 34%,#323459,transparent 65%),linear-gradient(128deg,#242744,#18192e);border-radius:18px}
-.moments h2 span:first-child{color:var(--accent)}
-.moments p{margin-top:14px}
-.prints{display:flex;width:53%;gap:4%;flex:none;align-items:center}
-.prints a{width:48%;background:#fff3db;padding:8px 8px 22px;box-shadow:0 9px 20px #07081b73;transform:rotate(-5deg);transition:transform .25s}
-.prints a+a{transform:rotate(5deg)}
-.prints a:hover{transform:rotate(0) scale(1.035)}
-.prints img{width:100%}
+.moments{margin-block:60px 50px;scroll-margin-top:26px;padding:48px 5%;display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,31%);align-items:center;gap:7%;background:radial-gradient(ellipse at 76% 34%,#323459,transparent 65%),linear-gradient(128deg,#242744,#18192e);border-radius:18px}
+.moments h2{line-height:1.22;text-wrap:balance}
+.moments h2 span:first-child,.replay span:first-child{color:var(--accent)}
+.moments p{margin-top:18px;line-height:1.72;color:#dddff0;overflow-wrap:anywhere;text-wrap:pretty}
+.moments code{font:600 .9em ui-monospace,monospace;color:#ffbe92;padding:.1em .34em;background:#101229;white-space:nowrap;border-radius:4px}
+.replay{margin-top:22px}
+.print{display:block;max-width:324px;padding:9px 9px 0;background:#fff3db;box-shadow:0 9px 20px #07081b73;transform:rotate(4deg);transition:transform .25s}
+.print:hover{transform:rotate(0) scale(1.025)}
+.print img{width:100%}
+.print span{display:block;color:#272340;text-align:center;font:700 18px/2.3 ui-monospace,monospace}
+.print b{color:#e95a4c}
 .foot{padding:30px 0 42px;border-top:1px solid var(--border);gap:18px;justify-content:space-between}
 .foot .brand{font-size:17px;color:var(--text)}
 #languages{justify-content:center;flex-wrap:wrap;row-gap:10px}
@@ -156,9 +161,12 @@ figcaption{font-size:15px;margin-top:12px;line-height:1.5}
  .hero h2{font-size:clamp(17px,4.9vw,24px)}
  .collection{grid-template-columns:1fr;gap:23px;margin:19px 0 23px}
  .games{padding-top:8px}
- .moments{flex-direction:column;align-items:flex-start;padding:30px 6% 43px;margin-block:35px}
- .prints{width:100%;margin-top:30px}
- .prints a{padding:5px 5px 15px}
+ .moments{grid-template-columns:1fr;gap:30px;padding:27px 6% 38px;margin-block:35px}
+ .moments h2{align-items:baseline;gap:9px}
+ .moments p{font-size:16px;margin-top:16px}
+ .portrait{justify-self:center;width:min(80%,260px)}
+ .print{padding:6px 6px 0}
+ .print span{font-size:16px}
  .watch{bottom:10px;right:10px;font-size:13px}
  .button{font-size:15px;min-height:46px}
  .foot{padding-block:24px}

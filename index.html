@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c0d1a">
   <title>watson · Backend Engineer &amp; Game Developer</title>
-  <meta name="description" content="I’m a veteran programmer from China and a retro game fan. I started out writing every line of code by hand. These days I’m hooked on AI-assisted web coding.">
+  <meta name="description" content="I’m an old-school programmer with a soft spot for retro games. I got my start in PHP. Lately I’ve been so hooked on vibe coding that I’ve put my pixel self in a game.">
   <link rel="canonical" href="https://zuomian726.github.io/">
   <meta property="og:title" content="watson · Backend Engineer &amp; Game Developer">
   <meta property="og:image" content="https://zuomian726.github.io/assets/watson.webp">
-  <meta property="og:description" content="A developer from China with a soft spot for retro games. Explore After School, Mengzi Story and Rotten Academy.">
+  <meta property="og:description" content="A backend engineer with a soft spot for retro games. Explore After School, Mengzi Story and Rotten Academy.">
   <link rel="icon" href="assets/w.svg">
-  <link rel="stylesheet" href="portfolio.css">
-  <script defer src="portfolio.js"></script>
+  <link rel="stylesheet" href="portfolio.css?v=story">
+  <script defer src="portfolio.js?v=story"></script>
   <script defer src="arcade.js"></script>
 </head>
 <body id="top">
@@ -30,7 +30,7 @@
       <nav>
         <a href="#about" data-key="about">About</a>
         <a href="#games" data-key="games">Games</a>
-        <a href="#photos" data-key="photos">Off screen</a>
+        <a href="#story" data-key="story">My story</a>
         <a href="#arcade" data-key="arcade">Mini game</a>
       </nav>
       <div class="langbox">
@@ -49,7 +49,7 @@
           <p class="hello"><span aria-hidden="true"></span><span data-key="hello">Hi, I’m</span></p>
           <h1><img src="assets/name.svg" alt="watson"></h1>
           <h2><span data-key="backend">Backend Engineer</span><i></i><span data-key="developer">Game Developer</span></h2>
-          <p class="intro" data-key="bio">I’m a veteran programmer from China and a retro game fan. I started out writing every line of code by hand. These days I’m hooked on AI-assisted web coding.</p>
+          <p class="intro"><span data-key="bio">I’m an old-school programmer with a soft spot for retro games. I got my start in PHP. Lately I’ve been so hooked on vibe coding that I’ve put my pixel self in a game.</span> <a href="#story"><span data-key="story">My story</span> ↘</a></p>
           <div class="ctas">
             <a href="#games" class="button main"><svg><use href="#pad"/></svg><span data-key="explore">Explore games</span></a>
             <a class="button outline" href="#arcade"><span aria-hidden="true">★</span><span data-key="arcade">Mini game</span></a>
@@ -120,14 +120,19 @@
         <div id="status" aria-live="polite"></div>
       </div>
     </section>
-    <section class="wrap moments" id="photos">
-      <div>
-        <h2><span aria-hidden="true">✦</span><span data-key="photos">Off screen</span></h2>
-        <p data-key="lifeText">Tank top or winter jacket, the sunglasses never miss a day.</p>
+    <section class="wrap moments" id="story" aria-labelledby="story-title">
+      <div class="story-copy">
+        <h2 id="story-title"><span aria-hidden="true">✦</span><span data-key="storyTitle">From PHP to Vibe Coding</span></h2>
+        <p data-key="storyPhp">My first PHP debugger was a line of code. I’d drop in <code>echo 1</code> and refresh. If a 1 showed up, I’d go a few lines further and add <code>echo 2</code>. If the page still said 1, I knew where to look. That’s what I mean by coding the old-fashioned way.</p>
+        <p data-key="storyGames">After years of backend work, I can look at an empty seat on a school bus and wonder which database table should store its status. While making After School, I caught myself asking a different question. What happened to the kid who sat there yesterday?</p>
+        <p data-key="storyAI">Then I got into vibe coding. I gave AI my avatar because I wanted to see what I’d look like running in pixels. That’s how I ended up in Star Dash, chasing stars in sunglasses. I still hit refresh every few lines. I used to be looking for a 1. Now I’m sneaking in one more round.</p>
+        <a class="replay" href="#arcade"><span aria-hidden="true">★</span> <span data-key="storyPlay">Play Star Dash</span> ↑</a>
       </div>
-      <div class="prints">
-        <a href="assets/outside-1.jpg" data-gallery="photos"><img src="assets/outside-1.jpg" loading="lazy" width="1280" height="1544" alt="watson · 01"></a>
-        <a href="assets/outside-2.jpg" data-gallery="photos"><img src="assets/outside-2.jpg" loading="lazy" width="1280" height="1706" alt="watson · 02"></a>
+      <div class="portrait" id="photos">
+        <a href="assets/outside-2.jpg" data-gallery="portrait" class="print">
+          <img src="assets/outside-2.jpg" loading="lazy" width="1280" height="1706" alt="watson">
+          <span aria-hidden="true">watson <b>♥</b></span>
+        </a>
       </div>
     </section>
   </main>
