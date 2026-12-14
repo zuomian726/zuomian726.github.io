@@ -5,150 +5,188 @@ const all = selector => document.querySelectorAll(selector)
 const labels = 'about games story arcade hello backend developer explore watch life action download project play scan'.split(' ')
 const languages = {
   en: {
-    name: 'English',
-    menu: ['About','Games',"My story",'Mini game','Hi, I’m','Backend Engineer','Game Developer','Explore games','Gameplay','School life sim','Pixel survival','Get the demo','Game page','Play now','WeChat'],
-    bio: 'I’m an old-school programmer with a soft spot for retro games. I got my start in PHP. Lately I’ve been so hooked on vibe coding that I’ve put my pixel self in a game.',
-    schoolText: 'On day one, you pick a window seat on the school bus. A term later, you look straight to the back row. Four years at Maplewood High, and every day at three you get to decide where to go and who to wait for.',
-    mengziText: '“I’ll be right back,” said your teacher. Three readings later, she’s still missing. The playground is crawling with zombies! Rescue 24 friends across eight stages with a little help from flying book pages and a packed lunch.',
-    academyText: 'Your first day. Two hundred yuan from Mum, a keycard for room 407 and a photo with your three new roommates. Three years from now, will all four of you be in the graduation picture?',
-    storyTitle: "From PHP to Vibe Coding",
-    storyPhp: "My first PHP debugger was a line of code. I’d drop in echo 1 and refresh. If a 1 showed up, I’d go a few lines further and add echo 2. If the page still said 1, I knew where to look. That’s what I mean by coding the old-fashioned way.",
-    storyGames: "After years of backend work, I can look at an empty seat on a school bus and wonder which database table should store its status. While making After School, I caught myself asking a different question. What happened to the kid who sat there yesterday?",
-    storyAI: "Then I got into vibe coding. I gave AI my avatar because I wanted to see what I’d look like running in pixels. That’s how I ended up in Star Dash, chasing stars in sunglasses. I still hit refresh every few lines. I used to be looking for a 1. Now I’m sneaking in one more round.",
+    name: "English",
+    menu: ["About","Games","My story","Mini game","Hi, I’m","Backend Engineer","Game Developer","Explore games","Gameplay","School life sim","Pixel survival","Get the demo","Game page","Play now","WeChat"],
+    bio: "I’m an old-school programmer with a soft spot for retro games. I used to scour every corner of a map for secrets. Now I get to hide them.",
+    schoolText: "On day one, you pick a window seat on the school bus. A term later, you look straight to the back row. Four years at Maplewood High, and every day at three you get to decide where to go and who to wait for.",
+    mengziText: "“I’ll be right back,” said your teacher. Three readings later, she’s still missing. The playground is crawling with zombies! Rescue 24 friends across eight stages with a little help from flying book pages and a packed lunch.",
+    academyText: "Your first day. Two hundred yuan from Mum, a keycard for room 407 and a photo with your three new roommates. Three years from now, will all four of you be in the graduation picture?",
+    storyTitle: "The sign says right. I go left.",
+    storyDetour: "The village elder begs me to hurry east to the castle. I nod solemnly, step outside and head west. I hug every wall, try every door and walk straight into the first waterfall I see. Twice, just in case.",
+    storyCoin: "Sometimes a ten-minute detour earns me a single gold coin. I love that little chime. It feels like the person who hid the coin all those years ago just reached through the screen to give me a high five.",
+    storyRetro: "That’s what keeps me coming back to retro games. A few blue pixels flicker and I can hear the river. A tiny figure on a bridge says “See you tomorrow,” and now I’ve got plans for tomorrow.",
+    storyMaking: "Somewhere along the way I started redesigning games in my head. What if I missed the school bus? Could I follow the river to school? What if I met that classmate I’d been working up the nerve to talk to? Then it hit me. I’d been writing software for years. Why was I waiting for someone else to make this game?",
+    storyBridge: "So I built that path into After School. You can catch the bus or walk along the river and cross the wooden bridge. If you like taking the long way, try that walk again when it snows.",
+    storyAI: "Lately I’ve been into vibe coding. With a little help from AI, my avatar became the tiny runner in sunglasses in Star Dash. I used to say “One more round.” Now I say “One more playtest.” Sounds much more professional.",
+    storyHint: "By the way, there’s a coin hidden on this page.",
+    coinPick: "Pick up the coin",
+    coinFound: "Ding! I knew you’d come this way.",
     storyPlay: "Play Star Dash",
-    how: 'Scan with WeChat or press and hold the code inside WeChat.'
+    how: "Scan with WeChat or press and hold the code inside WeChat."
   },
   de: {
-    name: 'Deutsch',
-    menu: ['Über mich','Spiele',"Meine Geschichte",'Minispiel','Hallo, ich bin','Backend-Entwickler','Spieleentwickler','Spiele ansehen','Spielvideo','Schulsimulation','Pixel-Survival','Demo laden','Spielseite','Jetzt spielen','WeChat'],
-    bio: 'Ich bin Programmierer der alten Schule und liebe Retrospiele. Angefangen habe ich mit PHP. Mittlerweile hat mich das Vibe Coding so gepackt, dass sogar mein Pixel-Ich in einem Spiel mitläuft.',
-    schoolText: 'Am ersten Tag nimmst du im Schulbus einen Fensterplatz. Ein Halbjahr später schaust du zuerst in die letzte Reihe. Vier Jahre an der Maplewood High. Jeden Tag um drei entscheidest du, wohin du gehst und auf wen du wartest.',
-    mengziText: 'Die Lehrerin wollte gleich zurück sein. Jetzt steht sie mitten unter Zombies! Rette in acht Leveln 24 Menschen. Fliegende Buchseiten und ein Pausenbrot helfen dir dabei.',
-    academyText: '200 Yuan von Mama, die Schlüsselkarte für Zimmer 407 und ein Foto mit deinen drei neuen Mitbewohnern. Seid ihr in drei Jahren auf dem Abschlussfoto noch zu viert?',
-    storyTitle: "Von PHP zum Vibe Coding",
-    storyPhp: "Mein erster PHP-Debugger bestand aus einer Zeile. Ich schrieb echo 1 und lud die Seite neu. Erschien die 1, setzte ich ein paar Zeilen weiter unten ein echo 2. Blieb es bei der 1, wusste ich, wo ich suchen musste. So ging Programmieren nach alter Schule.",
-    storyGames: "Nach Jahren im Backend sehe ich einen leeren Platz im Schulbus und überlege, in welcher Tabelle ich seinen Status speichern würde. Bei der Arbeit an After School ging mir eine andere Frage durch den Kopf. Wo ist eigentlich das Kind, das gestern hier saß?",
-    storyAI: "Dann entdeckte ich Vibe Coding. Ich gab der KI meinen Avatar, weil ich sehen wollte, wie mein Pixel-Ich läuft. Jetzt jage ich in Star Dash mit Sonnenbrille den Sternen hinterher. Alle paar Zeilen lade ich die Seite neu, genau wie damals. Früher suchte ich die 1. Heute spiele ich heimlich noch eine Runde.",
+    name: "Deutsch",
+    menu: ["Über mich","Spiele","Meine Geschichte","Minispiel","Hallo, ich bin","Backend-Entwickler","Spieleentwickler","Spiele ansehen","Spielvideo","Schulsimulation","Pixel-Survival","Demo laden","Spielseite","Jetzt spielen","WeChat"],
+    bio: "Ich bin Programmierer der alten Schule und liebe Retrospiele. Früher habe ich jeden Winkel der Karte nach Geheimnissen abgesucht. Jetzt darf ich sie selbst verstecken.",
+    schoolText: "Am ersten Tag nimmst du im Schulbus einen Fensterplatz. Ein Halbjahr später schaust du zuerst in die letzte Reihe. Vier Jahre an der Maplewood High. Jeden Tag um drei entscheidest du, wohin du gehst und auf wen du wartest.",
+    mengziText: "Die Lehrerin wollte gleich zurück sein. Jetzt steht sie mitten unter Zombies! Rette in acht Leveln 24 Menschen. Fliegende Buchseiten und ein Pausenbrot helfen dir dabei.",
+    academyText: "200 Yuan von Mama, die Schlüsselkarte für Zimmer 407 und ein Foto mit deinen drei neuen Mitbewohnern. Seid ihr in drei Jahren auf dem Abschlussfoto noch zu viert?",
+    storyTitle: "Der Pfeil zeigt nach rechts. Ich gehe links.",
+    storyDetour: "Der Dorfälteste bittet mich, sofort zur Burg im Osten zu eilen. Ich nicke ernst, verlasse das Dorf und laufe nach Westen. Ich taste jede Mauer ab, probiere jede Tür und renne geradewegs in den ersten Wasserfall. Zur Sicherheit zweimal.",
+    storyCoin: "Manchmal finde ich nach zehn Minuten Umweg eine einzige Goldmünze. Ich liebe dieses leise Klingeln. Als würde mir die Person, die sie vor Jahren versteckt hat, durch den Bildschirm hindurch die Hand zum Abklatschen reichen.",
+    storyRetro: "Deshalb komme ich immer wieder zu Retrospielen zurück. Ein paar blaue Pixel flackern und schon höre ich den Fluss. Eine kleine Figur auf der Brücke sagt „Bis morgen!“ und plötzlich habe ich morgen etwas vor.",
+    storyMaking: "Irgendwann fing ich an, die Spiele im Kopf umzubauen. Was, wenn ich den Schulbus verpasse? Komme ich am Fluss entlang zur Schule? Und wenn ich auf der Brücke jemanden aus meiner Klasse treffe, den ich schon lange ansprechen will? Da fiel mir auf, dass ich seit Jahren programmiere. Wieso warte ich eigentlich darauf, dass jemand anders dieses Spiel macht?",
+    storyBridge: "Also habe ich den Weg in After School eingebaut. Du kannst den Bus nehmen oder am Fluss entlang über die Holzbrücke gehen. Wenn du Umwege magst, geh die Strecke noch mal, wenn es schneit.",
+    storyAI: "In letzter Zeit hat mich das Vibe Coding gepackt. Mit KI habe ich aus meinem Avatar den kleinen Läufer mit Sonnenbrille in Star Dash gemacht. Endlich klingt „Nur noch eine Runde“ nach Arbeit. Ich sage jetzt „Ich muss das noch einmal testen.“",
+    storyHint: "Übrigens ist auch auf dieser Seite eine Münze versteckt.",
+    coinPick: "Münze aufheben",
+    coinFound: "Kling! Ich wusste, dass du hier vorbeikommst.",
     storyPlay: "Star Dash spielen",
-    how: 'Scanne den Code mit WeChat oder halte ihn in WeChat gedrückt.'
+    how: "Scanne den Code mit WeChat oder halte ihn in WeChat gedrückt."
   },
   es: {
-    name: 'Español',
-    menu: ['Sobre mí','Juegos',"Mi historia",'Minijuego','Hola, soy','Ingeniero backend','Desarrollador de juegos','Ver juegos','Partida','Simulación escolar','Supervivencia retro','Descargar demo','Página del juego','Jugar','WeChat'],
-    bio: 'Soy programador de la vieja escuela y me encantan los juegos retro. Empecé con PHP. Últimamente me he enganchado tanto al vibe coding que hasta mi versión en píxeles protagoniza un juego.',
-    schoolText: 'El primer día eliges la ventanilla del autobús. Un semestre más tarde, miras primero hacia la última fila. Cuatro años en Maplewood High y cada tarde a las tres decides adónde ir y a quién esperar.',
-    mengziText: 'La profe dijo que volvía enseguida. ¡Ahora la rodean zombis en el patio! Con páginas que vuelan y una buena merienda, rescata a 24 personas a lo largo de ocho niveles.',
-    academyText: '200 yuanes de mamá, la tarjeta de la habitación 407 y una foto con tus tres nuevos compañeros. ¿Seguiréis juntos en la foto de graduación dentro de tres años?',
-    storyTitle: "De PHP al Vibe Coding",
-    storyPhp: "Mi primer depurador de PHP cabía en una línea. Escribía echo 1 y recargaba la página. Si aparecía el 1, añadía echo 2 unas líneas más abajo. Si seguía viendo solo el 1, ya sabía dónde buscar. Así programaba yo a la vieja usanza.",
-    storyGames: "Después de tantos años trabajando en el backend, veo un asiento vacío en el autobús escolar y me pregunto en qué tabla guardaría su estado. Al crear After School se me ocurrió otra pregunta. ¿Qué habrá pasado con la persona que se sentó aquí ayer?",
-    storyAI: "Luego descubrí el vibe coding. Le pasé mi avatar a la IA para ver cómo correría mi versión en píxeles. Así acabé persiguiendo estrellas con gafas de sol en Star Dash. Sigo recargando la página cada pocas líneas. Antes buscaba el 1. Ahora aprovecho para echar otra partida.",
+    name: "Español",
+    menu: ["Sobre mí","Juegos","Mi historia","Minijuego","Hola, soy","Ingeniero backend","Desarrollador de juegos","Ver juegos","Partida","Simulación escolar","Supervivencia retro","Descargar demo","Página del juego","Jugar","WeChat"],
+    bio: "Soy programador de la vieja escuela y fan de los juegos retro. Antes recorría cada rincón del mapa en busca de secretos. Ahora me toca esconderlos.",
+    schoolText: "El primer día eliges la ventanilla del autobús. Un semestre más tarde, miras primero hacia la última fila. Cuatro años en Maplewood High y cada tarde a las tres decides adónde ir y a quién esperar.",
+    mengziText: "La profe dijo que volvía enseguida. ¡Ahora la rodean zombis en el patio! Con páginas que vuelan y una buena merienda, rescata a 24 personas a lo largo de ocho niveles.",
+    academyText: "200 yuanes de mamá, la tarjeta de la habitación 407 y una foto con tus tres nuevos compañeros. ¿Seguiréis juntos en la foto de graduación dentro de tres años?",
+    storyTitle: "La flecha indica la derecha. Yo voy a la izquierda.",
+    storyDetour: "El anciano de la aldea me ruega que corra al castillo del este. Asiento con cara seria, salgo de la aldea y me voy al oeste. Recorro cada muro, pruebo cada puerta y me meto de cabeza en la primera cascada que veo. Dos veces, por si acaso.",
+    storyCoin: "A veces, después de diez minutos de rodeo, el cofre solo tiene una moneda de oro. Me encanta ese tintineo. Es como si la persona que la escondió hace años atravesara la pantalla para chocar esos cinco conmigo.",
+    storyRetro: "Por eso vuelvo a los juegos retro. Parpadean unos píxeles azules y ya oigo el río. Un personajillo en el puente me dice «Hasta mañana» y de pronto ya tengo planes para mañana.",
+    storyMaking: "Un día empecé a cambiar los juegos en mi cabeza. ¿Y si pierdo el autobús escolar? ¿Podría llegar a clase siguiendo el río? ¿Y si en el puente me cruzo con esa persona de clase con la que nunca me atrevo a hablar? Entonces caí en la cuenta. Llevaba años programando. ¿Por qué esperaba a que alguien más hiciera ese juego?",
+    storyBridge: "Así que hice ese camino en After School. Puedes coger el autobús o caminar junto al río y cruzar el puente de madera. Si te gustan los rodeos, vuelve cuando nieve.",
+    storyAI: "Últimamente me he enganchado al vibe coding. Con ayuda de la IA convertí mi avatar en el corredor con gafas de sol de Star Dash. Por fin he conseguido que «una partida más» suene a trabajo. Ahora digo «Me falta una última prueba».",
+    storyHint: "Por cierto, hay una moneda escondida en esta página.",
+    coinPick: "Recoger la moneda",
+    coinFound: "¡Clin! Sabía que pasarías por aquí.",
     storyPlay: "Jugar a Star Dash",
-    how: 'Escanea con WeChat o mantén pulsada la imagen en WeChat.'
+    how: "Escanea con WeChat o mantén pulsada la imagen en WeChat."
   },
   fr: {
-    name: 'Français',
-    menu: ['À propos','Jeux',"Mon parcours",'Mini-jeu','Bonjour, moi c’est','Ingénieur backend','Développeur de jeux','Voir les jeux','Partie','Simulation scolaire','Survie en pixels','Démo','Fiche du jeu','Jouer','WeChat'],
-    bio: 'Je suis développeur de la vieille école et fan de jeux rétro. J’ai commencé par le PHP. Le vibe coding me passionne tellement que mon double en pixels a fini par avoir son propre jeu.',
-    schoolText: 'Le premier jour, tu choisis une place près de la fenêtre du bus. Un semestre plus tard, tu regardes d’abord le dernier rang. Quatre ans à Maplewood High et chaque jour, à 15 h, tu décides où aller et qui attendre.',
-    mengziText: 'La maîtresse devait revenir tout de suite. La voilà encerclée de zombies dans la cour ! Des pages volantes et un bon goûter t’aideront à sauver 24 personnes en huit niveaux.',
-    academyText: '200 yuans de maman, la carte de la chambre 407 et une photo avec tes trois camarades de chambrée. Serez-vous encore quatre sur la photo de fin d’études dans trois ans ?',
-    storyTitle: "Du PHP au Vibe Coding",
-    storyPhp: "Mon premier débogueur PHP tenait en une ligne. Je glissais un echo 1 dans le code et je rechargeais la page. Si le 1 apparaissait, j’ajoutais un echo 2 quelques lignes plus bas. Si le 1 restait tout seul, je savais où chercher. C’était ma façon de coder à l’ancienne.",
-    storyGames: "Après des années de backend, je vois une place vide dans le bus scolaire et je me demande dans quelle table enregistrer son état. En créant After School, une autre question m’est venue. Où est passé l’élève qui était assis là hier ?",
-    storyAI: "Puis j’ai découvert le vibe coding. J’ai donné mon avatar à l’IA pour voir courir mon double en pixels. Voilà comment je me suis retrouvé à courir après les étoiles en lunettes de soleil dans Star Dash. Je recharge toujours la page toutes les deux ou trois lignes. Avant, je guettais le 1. Maintenant, j’en profite pour refaire une partie.",
+    name: "Français",
+    menu: ["À propos","Jeux","Mon parcours","Mini-jeu","Bonjour, moi c’est","Ingénieur backend","Développeur de jeux","Voir les jeux","Partie","Simulation scolaire","Survie en pixels","Démo","Fiche du jeu","Jouer","WeChat"],
+    bio: "Je suis développeur de la vieille école et fan de jeux rétro. Avant, je fouillais chaque recoin de la carte à la recherche de secrets. Maintenant, c’est moi qui les cache.",
+    schoolText: "Le premier jour, tu choisis une place près de la fenêtre du bus. Un semestre plus tard, tu regardes d’abord le dernier rang. Quatre ans à Maplewood High et chaque jour, à 15 h, tu décides où aller et qui attendre.",
+    mengziText: "La maîtresse devait revenir tout de suite. La voilà encerclée de zombies dans la cour ! Des pages volantes et un bon goûter t’aideront à sauver 24 personnes en huit niveaux.",
+    academyText: "200 yuans de maman, la carte de la chambre 407 et une photo avec tes trois camarades de chambrée. Serez-vous encore quatre sur la photo de fin d’études dans trois ans ?",
+    storyTitle: "La flèche indique la droite. Je pars à gauche.",
+    storyDetour: "Le doyen du village me supplie de filer au château, à l’est. Je hoche gravement la tête, je sors du village et je fonce à l’ouest. Je longe tous les murs, j’essaie toutes les portes et je me jette dans la première cascade venue. Deux fois, au cas où.",
+    storyCoin: "Parfois, après dix minutes de détour, le coffre ne contient qu’une pièce d’or. J’adore ce petit tintement. C’est comme si la personne qui l’avait cachée il y a des années passait la main à travers l’écran pour me taper dans la mienne.",
+    storyRetro: "Voilà pourquoi je reviens aux jeux rétro. Quelques pixels bleus scintillent et j’entends la rivière. Un petit bonhomme sur un pont me dit « À demain ! » et soudain, j’ai quelque chose de prévu pour demain.",
+    storyMaking: "Un jour, j’ai commencé à refaire les jeux dans ma tête. Et si je ratais le bus scolaire ? Je pourrais aller en cours en longeant la rivière ? Et si je croisais sur le pont cette personne de ma classe à qui je n’ose pas parler ? Là, ça a fait tilt. Je programmais depuis des années. Pourquoi attendre que quelqu’un d’autre crée ce jeu ?",
+    storyBridge: "Alors j’ai tracé ce chemin dans After School. On peut prendre le bus ou longer la rivière et passer le pont de bois. Si tu aimes les détours, refais la balade quand il neige.",
+    storyAI: "En ce moment, je suis à fond dans le vibe coding. Avec l’aide de l’IA, j’ai transformé mon avatar en petit coureur à lunettes de soleil dans Star Dash. J’ai enfin trouvé comment donner un air sérieux à « Encore une partie ». Maintenant, je dis « Juste un dernier test ».",
+    storyHint: "Au fait, une pièce se cache sur cette page.",
+    coinPick: "Ramasser la pièce",
+    coinFound: "Ding ! Je savais que tu passerais par là.",
     storyPlay: "Jouer à Star Dash",
-    how: 'Scanne le code avec WeChat ou appuie longuement dessus dans WeChat.'
+    how: "Scanne le code avec WeChat ou appuie longuement dessus dans WeChat."
   },
   ja: {
-    name: '日本語',
-    menu: ['自己紹介','ゲーム作品',"私の話",'ミニゲーム','こんにちは、','バックエンドエンジニア','ゲーム開発者','ゲームを見る','プレイ動画','学園生活シミュレーション','ドット絵サバイバル','体験版を入手','作品紹介','今すぐ遊ぶ','WeChat'],
-    bio: 'ベテランプログラマーで、レトロゲームが大好きです。出発点は PHP。最近は Vibe Coding に夢中で、とうとうドット絵の自分をゲームに登場させました。',
-    schoolText: '初めて乗ったスクールバスでは窓際の席を探した。学期が終わる頃、真っ先に見るのは一番後ろの席。メープルウッド高校での4年間、午後3時からどこへ行くか、誰を待つかは君次第。',
-    mengziText: 'すぐ戻ると言った先生が、校庭でゾンビに囲まれていた！ 飛び交う本のページとお弁当を味方に、8つのステージで24人を救おう。',
-    academyText: '母さんからの200元と407号室のカードキー。新しいルームメイト3人と初めての記念撮影。3年後の卒業写真にも、4人そろって写っているかな？',
-    storyTitle: "手書きの PHP から Vibe Coding へ",
-    storyPhp: "PHP を書き始めた頃、私のデバッガーはたった一行でした。まず echo 1 と書いてページを更新。1 が出たら数行先に echo 2 を追加する。画面に 1 しか出なければ、探す場所はもうわかります。これが私流の昔ながらのプログラミングです。",
-    storyGames: "バックエンドの仕事が長いせいか、スクールバスの空席を見ると「この席の状態はどのテーブルに入れよう」と考えてしまいます。ところが『After School』を作っていると、ふと別のことが気になりました。昨日ここに座っていた子、今日はどうしたんだろう。",
-    storyAI: "最近は Vibe Coding で、ドット絵になった自分が走るところを見たくて AI にアバターを渡しました。そうして生まれたのが『Star Dash』。サングラス姿で星を追いかけているのが私です。今でも数行書くたびにページを更新します。昔は 1 を確認するため。今は、もう一回遊ぶためです。",
+    name: "日本語",
+    menu: ["自己紹介","ゲーム作品","私の話","ミニゲーム","こんにちは、","バックエンドエンジニア","ゲーム開発者","ゲームを見る","プレイ動画","学園生活シミュレーション","ドット絵サバイバル","体験版を入手","作品紹介","今すぐ遊ぶ","WeChat"],
+    bio: "レトロゲームが大好きな古参プログラマーです。昔はマップの隅々まで秘密を探して回っていました。今は僕が隠す番です。",
+    schoolText: "初めて乗ったスクールバスでは窓際の席を探した。学期が終わる頃、真っ先に見るのは一番後ろの席。メープルウッド高校での4年間、午後3時からどこへ行くか、誰を待つかは君次第。",
+    mengziText: "すぐ戻ると言った先生が、校庭でゾンビに囲まれていた！ 飛び交う本のページとお弁当を味方に、8つのステージで24人を救おう。",
+    academyText: "母さんからの200元と407号室のカードキー。新しいルームメイト3人と初めての記念撮影。3年後の卒業写真にも、4人そろって写っているかな？",
+    storyTitle: "矢印は右。僕は左へ。",
+    storyDetour: "村長に「勇者よ、急いで東の城へ！」と頼まれたら、神妙な顔でうなずきます。村を出たら西へ直行。壁沿いに歩いて、扉は全部開けてみる。滝を見つけたら、もちろん突っ込みます。念のため二回。",
+    storyCoin: "10分も遠回りして、宝箱の中身は金貨がたったの一枚。それでも、あの「チャリン」がうれしいんです。何年も前にそこに金貨を隠した人と、画面越しにハイタッチしたような気分になります。",
+    storyRetro: "レトロゲームのこんなところが好きです。青いドットがいくつか瞬くだけで、川のせせらぎが聞こえてくる。橋の上の小さなキャラが「また明日ね」と言ったら、もう明日の予定が決まってしまう。",
+    storyMaking: "そのうち、頭の中で勝手にゲームを作り変えるようになりました。スクールバスに乗り遅れたら？ 川沿いを歩いて学校に行けたら？ 橋の上で、ずっと話しかけたかったあの子に会えたら？ そこでふと気づいたんです。もう何年もプログラムを書いてるのに、どうして誰かがこのゲームを作るのを待ってるんだろう。",
+    storyBridge: "そこで『After School』にこの道を作りました。バスに乗ってもいいし、川沿いを歩いて木の橋を渡ってもいい。遠回りが好きな人は、雪の日にもう一度歩いてみてください。",
+    storyAI: "最近は Vibe Coding に夢中で、AI と一緒に自分のアバターを『Star Dash』のサングラス姿のランナーにしました。「あと一回だけ」を仕事っぽく言う方法も見つけました。「もう一回だけテストします」って。",
+    storyHint: "そうそう、このページにも金貨を一枚隠しました。",
+    coinPick: "金貨を拾う",
+    coinFound: "チャリン！ ここに来ると思ってたよ。",
     storyPlay: "Star Dash で遊ぶ",
-    how: 'WeChat でスキャンするか、WeChat 内で画像を長押ししてください。'
+    how: "WeChat でスキャンするか、WeChat 内で画像を長押ししてください。"
   },
   ko: {
-    name: '한국어',
-    menu: ['소개','게임',"나의 이야기",'미니게임','안녕하세요,','백엔드 엔지니어','게임 개발자','게임 둘러보기','플레이 영상','학교생활 시뮬레이션','픽셀 서바이벌','체험판 받기','게임 소개','바로 플레이','위챗'],
-    bio: '베테랑 프로그래머이자 레트로 게임 팬입니다. PHP로 시작해 요즘은 바이브 코딩에 푹 빠졌어요. 급기야 픽셀로 만든 저를 게임 주인공으로 삼았죠.',
-    schoolText: '첫날에는 통학 버스 창가 자리를 골랐다. 한 학기가 지나자 가장 먼저 뒷자리를 바라본다. 메이플우드 고등학교에서 보내는 4년, 매일 오후 3시에 어디로 갈지 누구를 기다릴지 정해 보자.',
-    mengziText: '금방 돌아오겠다던 선생님이 운동장에서 좀비에게 포위됐다! 날아다니는 책장과 따뜻한 도시락의 도움을 받아 여덟 스테이지에서 24명을 구하자.',
-    academyText: '엄마가 주신 200위안과 407호 카드 키. 새 룸메이트 세 명과 찍은 첫 사진. 3년 뒤 졸업 사진에도 넷이 함께 있을까?',
-    storyTitle: "손으로 쓰던 PHP에서 Vibe Coding까지",
-    storyPhp: "처음 PHP를 쓸 때 제 디버거는 딱 한 줄이었어요. 코드 중간에 echo 1을 넣고 새로 고침을 합니다. 1이 보이면 몇 줄 아래에 echo 2를 넣었죠. 여전히 1만 보이면 어디를 살펴봐야 할지 알 수 있었어요. 제가 말하는 옛날식 코딩이 바로 이런 거예요.",
-    storyGames: "백엔드 일을 오래 하다 보니 통학 버스 빈자리를 보고도 좌석 상태를 어느 테이블에 저장할지부터 생각하게 돼요. 그런데 After School을 만들다 문득 이런 생각이 들었죠. 어제 여기 앉았던 친구는 오늘 왜 안 왔을까?",
-    storyAI: "요즘은 바이브 코딩에 빠져 픽셀로 만든 제가 달리는 모습이 궁금해 AI에 아바타를 건넸어요. 그렇게 Star Dash에서 선글라스를 쓰고 별을 쫓게 됐죠. 지금도 몇 줄 쓰면 새로 고침을 해요. 예전엔 1이 떴는지 보려고 그랬고, 요즘은 한 판 더 하려고요.",
+    name: "한국어",
+    menu: ["소개","게임","나의 이야기","미니게임","안녕하세요,","백엔드 엔지니어","게임 개발자","게임 둘러보기","플레이 영상","학교생활 시뮬레이션","픽셀 서바이벌","체험판 받기","게임 소개","바로 플레이","위챗"],
+    bio: "레트로 게임을 좋아하는 베테랑 프로그래머입니다. 예전엔 숨겨진 보물을 찾아 맵 구석구석을 뒤졌어요. 이제는 제가 숨길 차례예요.",
+    schoolText: "첫날에는 통학 버스 창가 자리를 골랐다. 한 학기가 지나자 가장 먼저 뒷자리를 바라본다. 메이플우드 고등학교에서 보내는 4년, 매일 오후 3시에 어디로 갈지 누구를 기다릴지 정해 보자.",
+    mengziText: "금방 돌아오겠다던 선생님이 운동장에서 좀비에게 포위됐다! 날아다니는 책장과 따뜻한 도시락의 도움을 받아 여덟 스테이지에서 24명을 구하자.",
+    academyText: "엄마가 주신 200위안과 407호 카드 키. 새 룸메이트 세 명과 찍은 첫 사진. 3년 뒤 졸업 사진에도 넷이 함께 있을까?",
+    storyTitle: "화살표는 오른쪽, 나는 왼쪽",
+    storyDetour: "촌장님이 “용사여, 어서 동쪽 성으로 가시오!”라고 하면 진지하게 고개를 끄덕입니다. 그리고 마을을 나서자마자 서쪽으로 달려요. 벽을 따라 걷고 문은 하나하나 열어 봅니다. 폭포가 보이면 일단 뛰어들죠. 혹시 모르니 두 번.",
+    storyCoin: "그렇게 10분을 돌아서 찾은 보물 상자에 금화 한 닢만 들어 있을 때도 있어요. 그래도 그 짤랑 소리가 참 좋아요. 오래전에 금화를 숨겨 둔 사람과 화면 너머로 하이파이브를 하는 기분이거든요.",
+    storyRetro: "그래서 자꾸 레트로 게임으로 돌아옵니다. 파란 픽셀 몇 개만 반짝여도 물소리가 들려요. 다리 위 작은 캐릭터가 “내일 봐!”라고 한마디 하면 어느새 내일 약속까지 생깁니다.",
+    storyMaking: "언젠가부터 머릿속으로 게임을 뜯어고치기 시작했어요. 통학 버스를 놓치면 어떨까? 강을 따라 걸어서 학교에 갈 수 있다면? 다리 위에서 늘 말 걸고 싶던 반 친구를 만난다면? 문득 이런 생각이 들었어요. 내가 프로그래밍을 한 지 몇 년인데 왜 누가 이 게임을 만들어 주길 기다리고 있지?",
+    storyBridge: "그래서 After School에 그 길을 만들었습니다. 버스를 타도 되고 강을 따라 걸어 나무다리를 건너도 돼요. 돌아가는 길을 좋아한다면 눈 오는 날 한 번 더 걸어 보세요.",
+    storyAI: "요즘은 바이브 코딩에 푹 빠져 AI와 함께 제 아바타를 Star Dash의 선글라스 쓴 러너로 만들었어요. 이제 “한 판만 더”를 제법 일처럼 들리게 말할 수 있습니다. “테스트 한 번만 더 할게요.”",
+    storyHint: "참, 이 페이지에도 금화 한 닢을 숨겨 뒀어요.",
+    coinPick: "금화 줍기",
+    coinFound: "짤랑! 여기 올 줄 알았어요.",
     storyPlay: "Star Dash 한 판 하기",
-    how: '위챗으로 스캔하거나 위챗에서 이미지를 길게 누르세요.'
+    how: "위챗으로 스캔하거나 위챗에서 이미지를 길게 누르세요."
   },
   pt: {
-    name: 'Português',
-    menu: ['Sobre mim','Jogos',"Minha história",'Minijogo','Olá, eu sou','Engenheiro backend','Desenvolvedor de jogos','Ver jogos','Gameplay','Simulação escolar','Sobrevivência pixelada','Baixar demo','Página do jogo','Jogar','WeChat'],
-    bio: 'Sou programador da velha guarda e adoro jogos retrô. Comecei com PHP. Ultimamente estou tão vidrado em vibe coding que até minha versão em pixels ganhou um jogo.',
-    schoolText: 'No primeiro dia, você escolhe a janela do ônibus escolar. Um semestre depois, olha primeiro para a última fileira. São quatro anos em Maplewood High. Todo dia às três, você decide aonde ir e por quem esperar.',
-    mengziText: 'A professora disse que já voltava. Agora está cercada de zumbis na quadra! Conte com páginas voadoras e um lanche para resgatar 24 pessoas em oito fases.',
-    academyText: 'Duzentos yuans da sua mãe, o cartão do quarto 407 e uma foto com três novos colegas de quarto. Daqui a três anos, os quatro vão aparecer na foto de formatura?',
-    storyTitle: "Do PHP ao Vibe Coding",
-    storyPhp: "Meu primeiro depurador de PHP cabia em uma linha. Eu colocava um echo 1 no código e atualizava a página. Se aparecesse o 1, acrescentava echo 2 algumas linhas abaixo. Se continuasse aparecendo só o 1, eu já sabia onde procurar. Era o meu jeito de programar à moda antiga.",
-    storyGames: "Depois de tantos anos trabalhando com backend, vejo um banco vazio no ônibus escolar e me pergunto em qual tabela guardaria o estado daquele assento. Ao criar After School, comecei a pensar em outra coisa. Por onde anda a pessoa que sentou aqui ontem?",
-    storyAI: "Aí descobri o vibe coding. Passei meu avatar para a IA porque queria ver a minha versão em pixels correndo. Foi assim que acabei de óculos escuros, atrás das estrelas em Star Dash. Ainda atualizo a página a cada poucas linhas. Antes eu procurava o 1. Hoje aproveito para jogar mais uma partida.",
+    name: "Português",
+    menu: ["Sobre mim","Jogos","Minha história","Minijogo","Olá, eu sou","Engenheiro backend","Desenvolvedor de jogos","Ver jogos","Gameplay","Simulação escolar","Sobrevivência pixelada","Baixar demo","Página do jogo","Jogar","WeChat"],
+    bio: "Sou programador da velha guarda e fã de jogos retrô. Antes eu vasculhava cada canto do mapa atrás de segredos. Agora é a minha vez de escondê-los.",
+    schoolText: "No primeiro dia, você escolhe a janela do ônibus escolar. Um semestre depois, olha primeiro para a última fileira. São quatro anos em Maplewood High. Todo dia às três, você decide aonde ir e por quem esperar.",
+    mengziText: "A professora disse que já voltava. Agora está cercada de zumbis na quadra! Conte com páginas voadoras e um lanche para resgatar 24 pessoas em oito fases.",
+    academyText: "Duzentos yuans da sua mãe, o cartão do quarto 407 e uma foto com três novos colegas de quarto. Daqui a três anos, os quatro vão aparecer na foto de formatura?",
+    storyTitle: "A seta aponta para a direita. Eu vou para a esquerda.",
+    storyDetour: "O ancião da aldeia pede que eu corra até o castelo a leste. Faço que sim com a cabeça, todo sério, saio da aldeia e corro para oeste. Vou rente a cada muro, tento abrir todas as portas e me jogo na primeira cachoeira. Duas vezes, por via das dúvidas.",
+    storyCoin: "Às vezes dou uma volta de dez minutos e o baú só tem uma moeda de ouro. Adoro aquele barulhinho. É como se a pessoa que escondeu a moeda anos atrás estendesse a mão pela tela para bater aqui na minha.",
+    storyRetro: "É por isso que sempre volto aos jogos retrô. Bastam alguns pixels azuis piscando e já escuto o rio. Um bonequinho na ponte diz “Até amanhã!” e pronto, já tenho compromisso para amanhã.",
+    storyMaking: "Com o tempo, comecei a refazer os jogos na cabeça. E se eu perder o ônibus escolar? Dá para ir a pé pela margem do rio? E se eu encontrar na ponte aquela pessoa da turma com quem nunca tive coragem de conversar? Aí caiu a ficha. Eu já programava havia anos. Por que esperar que outra pessoa fizesse esse jogo?",
+    storyBridge: "Foi assim que coloquei esse caminho em After School. Você pode pegar o ônibus ou seguir o rio e atravessar a ponte de madeira. Se gosta de dar uma volta, faça esse passeio de novo quando nevar.",
+    storyAI: "Ultimamente estou vidrado em vibe coding. Com a ajuda da IA, transformei meu avatar no corredor de óculos escuros de Star Dash. Finalmente consegui fazer “só mais uma partida” soar como trabalho. Agora digo “só mais um teste”.",
+    storyHint: "A propósito, escondi uma moeda nesta página.",
+    coinPick: "Pegar a moeda",
+    coinFound: "Plim! Eu sabia que você viria por aqui.",
     storyPlay: "Jogar Star Dash",
-    how: 'Escaneie com o WeChat ou mantenha a imagem pressionada no WeChat.'
+    how: "Escaneie com o WeChat ou mantenha a imagem pressionada no WeChat."
   },
   ru: {
-    name: 'Русский',
-    menu: ['Обо мне','Игры',"Моя история",'Мини-игра','Привет, я','Бэкенд-инженер','Разработчик игр','Мои игры','Геймплей','Школьный симулятор','Пиксельное выживание','Скачать демо','Об игре','Играть','WeChat'],
-    bio: 'Я программист со стажем и поклонник ретроигр. Начинал с PHP. Теперь так увлёкся вайб-кодингом, что даже сделал себя героем пиксельной игры.',
-    schoolText: 'В первый день в школьном автобусе ты ищешь место у окна. Через семестр первым делом смотришь на задний ряд. Четыре года в школе Мейплвуд, и каждый день в три часа ты решаешь, куда пойти и кого подождать.',
-    mengziText: 'Учительница обещала скоро вернуться, а теперь она в окружении зомби на стадионе! Летающие страницы учебника и вкусный обед помогут спасти 24 человека за восемь уровней.',
-    academyText: 'Мама оставила тебе 200 юаней. В руках ключ от комнаты 407 и первое фото с тремя соседями. Через три года вы все четверо будете на выпускном снимке?',
-    storyTitle: "От PHP до вайб-кодинга",
-    storyPhp: "Мой первый отладчик на PHP умещался в одной строке. Я вставлял в код echo 1 и обновлял страницу. Появилась единица? Тогда на несколько строк ниже ставил echo 2. Если на экране по-прежнему была только единица, я уже знал, где искать. Вот так я программировал по старинке.",
-    storyGames: "За годы работы над бэкендом я привык, глядя на пустое место в школьном автобусе, прикидывать, в какой таблице хранить его статус. А когда делал After School, вдруг задумался о другом. Почему сегодня не пришёл тот, кто сидел здесь вчера?",
-    storyAI: "Потом я увлёкся вайб-кодингом. Мне стало интересно, как будет бегать моя пиксельная копия, и я дал ИИ свой аватар. Так я оказался в Star Dash, где в солнечных очках гоняюсь за звёздами. Я по-прежнему обновляю страницу через каждые несколько строк. Раньше я искал единицу. Теперь играю ещё один раунд.",
+    name: "Русский",
+    menu: ["Обо мне","Игры","Моя история","Мини-игра","Привет, я","Бэкенд-инженер","Разработчик игр","Мои игры","Геймплей","Школьный симулятор","Пиксельное выживание","Скачать демо","Об игре","Играть","WeChat"],
+    bio: "Я программист старой школы и любитель ретроигр. Раньше я обыскивал каждый уголок карты в поисках секретов. Теперь моя очередь их прятать.",
+    schoolText: "В первый день в школьном автобусе ты ищешь место у окна. Через семестр первым делом смотришь на задний ряд. Четыре года в школе Мейплвуд, и каждый день в три часа ты решаешь, куда пойти и кого подождать.",
+    mengziText: "Учительница обещала скоро вернуться, а теперь она в окружении зомби на стадионе! Летающие страницы учебника и вкусный обед помогут спасти 24 человека за восемь уровней.",
+    academyText: "Мама оставила тебе 200 юаней. В руках ключ от комнаты 407 и первое фото с тремя соседями. Через три года вы все четверо будете на выпускном снимке?",
+    storyTitle: "Стрелка направо, а я налево",
+    storyDetour: "Староста умоляет меня поспешить в замок на востоке. Я с серьёзным видом киваю, выхожу из деревни и бегу на запад. Проверяю каждую стену, дёргаю все двери и с разбегу ныряю в первый же водопад. На всякий случай дважды.",
+    storyCoin: "Иной раз после десяти минут блужданий в сундуке оказывается всего одна золотая монетка. Как же я люблю этот звон! Словно человек, который давным-давно спрятал там монетку, протянул руку сквозь экран, чтобы дать мне пять.",
+    storyRetro: "Вот за что я люблю ретроигры. Мерцают несколько синих пикселей, а я уже слышу журчание реки. Человечек на мосту говорит «До завтра!», и вот у меня уже есть планы на завтра.",
+    storyMaking: "Со временем я стал мысленно переделывать игры. А что, если я опоздаю на школьный автобус? Можно ли дойти до школы вдоль реки? А если на мосту я встречу кого-то из класса, с кем давно хочу заговорить? И тут до меня дошло. Я столько лет пишу программы. Зачем я жду, пока кто-то другой сделает эту игру?",
+    storyBridge: "Так в After School появилась эта тропинка. Можно сесть на автобус или пройти вдоль реки и перейти деревянный мост. Если любишь ходить в обход, прогуляйся там ещё раз, когда выпадет снег.",
+    storyAI: "Недавно я увлёкся вайб-кодингом и с помощью ИИ превратил свой аватар в бегуна в тёмных очках из Star Dash. Наконец-то я придумал, как заставить слова «Ещё одну партию» звучать по-деловому. Теперь я говорю «Ещё один тест».",
+    storyHint: "Кстати, на этой странице тоже спрятана монетка.",
+    coinPick: "Подобрать монетку",
+    coinFound: "Дзынь! Я знал, что ты сюда заглянешь.",
     storyPlay: "Сыграть в Star Dash",
-    how: 'Отсканируй код в WeChat или нажми и удерживай изображение в WeChat.'
+    how: "Отсканируй код в WeChat или нажми и удерживай изображение в WeChat."
   },
   zh: {
-    "name": "中文",
-    "menu": [
-        "关于我",
-        "游戏作品",
-        "我的故事",
-        "小游戏",
-        "你好，我是",
-        "后端工程师",
-        "游戏开发者",
-        "看看我的游戏",
-        "实机演示",
-        "像素校园生活模拟",
-        "像素动作生存",
-        "下载试玩",
-        "游戏主页",
-        "在线试玩",
-        "微信扫码"
-    ],
-    "bio": "我是个老程序员，也是个复古游戏迷。写 PHP 起家，最近沉迷 Vibe Coding，连自己的像素分身都安排进了游戏。",
-    "school": "放学以后",
-    "schoolText": "开学第一天，你在校车上挑了个靠窗的座位。一个学期后，你上车先看向最后一排。枫木高中的四年里，每天下午三点，去哪儿、等谁，都由你决定。",
-    "mengzi": "萌子物语",
-    "mengziText": "老师说去去就回，课文读了三遍也没见人。跑到操场一看，老师被丧尸围住了！冲进黄圈救人，带上会飞的书页和暖心便当，闯过八关，救回 24 位师生。",
-    "academy": "不良学院",
-    "academyText": "开学第一天，兜里有妈妈留下的 200 元，手里是 407 的寝室卡。你和三位室友拍下了第一张合照。三年后，毕业照里还会是你们四个吗？",
-    storyTitle: "从手写 PHP 到 Vibe Coding",
-    storyPhp: "刚开始写 PHP 时，我有一套很朴素的调试方法。找个地方塞一句 echo 1，刷新。看见 1 了，往下挪几行，再来个 echo 2。要是页面上只有 1，我就知道该去哪里翻了。这大概就是我说的「古法编程」。",
-    storyGames: "写后端久了，看到校车上有个空座位，我的第一反应可能是「这座位的状态该存哪张表？」做《放学以后》时，盯着同一个空座位，我突然想问「昨天坐在这儿的那个人，今天怎么没来？」",
-    storyAI: "最近玩起了 Vibe Coding。我把头像交给 AI，想看看像素版的自己跑起来什么样。于是有了《追星夜跑》，还有那个戴着墨镜、满街接星星的小人。我还是改两行就刷新一次。以前是看那个 1 出来没，现在嘛，再玩一局。",
+    name: "中文",
+    menu: ["关于我","游戏作品","我的故事","小游戏","你好，我是","后端工程师","游戏开发者","看看我的游戏","实机演示","像素校园生活模拟","像素动作生存","下载试玩","游戏主页","在线试玩","微信扫码"],
+    bio: "我是个老程序员，也是个复古游戏迷。以前玩游戏，最爱翻遍地图找彩蛋。现在自己做游戏，终于轮到我来藏了。",
+    school: "放学以后",
+    schoolText: "开学第一天，你在校车上挑了个靠窗的座位。一个学期后，你上车先看向最后一排。枫木高中的四年里，每天下午三点，去哪儿、等谁，都由你决定。",
+    mengzi: "萌子物语",
+    mengziText: "老师说去去就回，课文读了三遍也没见人。跑到操场一看，老师被丧尸围住了！冲进黄圈救人，带上会飞的书页和暖心便当，闯过八关，救回 24 位师生。",
+    academy: "不良学院",
+    academyText: "开学第一天，兜里有妈妈留下的 200 元，手里是 407 的寝室卡。你和三位室友拍下了第一张合照。三年后，毕业照里还会是你们四个吗？",
+    storyTitle: "路牌指右，我偏要往左",
+    storyDetour: "我打游戏有个毛病。村长说「勇者，快去东边的城堡！」我答应得好好的，一出村就往西跑。沿着墙根蹭一圈，每扇门都推一推。看见瀑布？那还用问，当然得往里撞两下。",
+    storyCoin: "有时候，绕了十分钟，宝箱里就一枚金币。可听见那声「叮」，我还是特别开心。好像隔了好多年，那个把金币藏在这儿的人，穿过屏幕跟我击了个掌。",
+    storyRetro: "我喜欢复古游戏里的这种默契。几块蓝色像素一闪一闪，我脑子里就有了哗啦啦的水声。桥头的小人只说了句「明天见」，我还真惦记着第二天再去找他。",
+    storyMaking: "后来，我开始在脑子里偷偷改游戏。错过校车怎么办？沿着河走能不能到学校？要是过桥的时候，正好碰上那个一直想搭话的同学呢？等等，我都写了这么多年程序了，怎么还在等别人做这款游戏？",
+    storyBridge: "于是，我把这条小路做进了《放学以后》。现在，你可以坐校车，也可以沿着河走过那座木桥。要是你也喜欢绕远路，等下雪了，记得再走一遍。",
+    storyAI: "最近迷上了 Vibe Coding，我又和 AI 一起，把自己的头像变成了《追星夜跑》里那个戴墨镜的小人。以前我说「最后一局」，现在我说「再测一局」。听上去敬业多了。",
+    storyHint: "对了，这一页也藏了一枚金币。",
+    coinPick: "捡起金币",
+    coinFound: "叮！就知道你会来。",
     storyPlay: "玩一局《追星夜跑》",
-    "how": "用微信扫一扫，或在微信里长按识别小程序码。"
-}
+    how: "用微信扫一扫，或在微信里长按识别小程序码。"
+  }
 }
 
 const lang = [new URLSearchParams(location.search).get('lang'), 'en']
@@ -158,18 +196,21 @@ const t = languages[lang]
   const copy = {school:'After School',mengzi:'Mengzi Story',academy:'Rotten Academy',...t}
   labels.forEach((key,i) => { copy[key] = t.menu[i] })
   all('[data-key]').forEach(node => { if (copy[node.dataset.key]) node.textContent = copy[node.dataset.key] })
-  const paragraph = $('[data-key="storyPhp"]')
-  const chunks = paragraph.textContent.split(/(echo [12])/)
-  paragraph.replaceChildren(...chunks.map(part => {
-    if (!/^echo [12]$/.test(part)) return part
-    const code = document.createElement('code')
-    code.textContent = part
-    return code
-  }))
   document.documentElement.lang = lang==='zh'?'zh-CN':lang
   document.title = 'watson · ' + copy.backend + ' & ' + copy.developer
   $('meta[name="description"]').content = copy.bio
 }
+
+// A small reward for readers who take the long way around.
+const coin = $('#coin')
+coin.hidden = false
+coin.setAttribute('aria-label', t.coinPick)
+coin.addEventListener('click', () => {
+  const found = coin.getAttribute('aria-expanded') !== 'true'
+  coin.setAttribute('aria-expanded', String(found))
+  $('#coin-note').textContent = found ? t.coinFound : ''
+})
+
 all('[data-dest]').forEach(a=>{
   const href = new URL(a.href)
   href.searchParams.set('lang', a.dataset.dest==='school' && lang !== 'zh' ? 'en' : lang)

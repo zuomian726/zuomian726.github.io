@@ -88,7 +88,14 @@ h3 svg{font-size:18px;color:var(--dim)}
 .moments h2{line-height:1.22;text-wrap:balance}
 .moments h2 span:first-child,.replay span:first-child{color:var(--accent)}
 .moments p{margin-top:18px;line-height:1.72;color:#dddff0;overflow-wrap:anywhere;text-wrap:pretty}
-.moments code{font:600 .9em ui-monospace,monospace;color:#ffbe92;padding:.1em .34em;background:#101229;white-space:nowrap;border-radius:4px}
+.moments [data-key=storyHint]{color:#ffcf91;font-weight:650}
+.keepsake{position:relative;max-width:324px}
+#coin{position:absolute;left:-30px;bottom:12%;display:grid;place-items:center;width:48px;height:48px;transform:rotate(-12deg);transition:transform .2s}
+#coin svg{width:32px;height:36px;filter:drop-shadow(0 3px 0 #22153570)}
+#coin:hover,#coin:focus-visible,#coin[aria-expanded=true]{transform:translate(-6px,-5px) rotate(5deg)}
+#coin[aria-expanded=true] svg{filter:drop-shadow(0 0 9px #ffc84b)}
+#coin-note{text-align:center;font-size:16px;line-height:1.45;color:#ffe694;position:absolute;top:calc(100% + 32px);width:100%;text-wrap:balance}
+.portrait{position:relative;min-width:0}
 .replay{margin-top:22px}
 .print{display:block;max-width:324px;padding:9px 9px 0;background:#fff3db;box-shadow:0 9px 20px #07081b73;transform:rotate(4deg);transition:transform .25s}
 .print:hover{transform:rotate(0) scale(1.025)}
@@ -165,6 +172,8 @@ figcaption{font-size:15px;margin-top:12px;line-height:1.5}
  .moments h2{align-items:baseline;gap:9px}
  .moments p{font-size:16px;margin-top:16px}
  .portrait{justify-self:center;width:min(80%,260px)}
+ #coin-note{position:static;margin-top:26px}
+ #coin-note:empty{margin-top:0}
  .print{padding:6px 6px 0}
  .print span{font-size:16px}
  .watch{bottom:10px;right:10px;font-size:13px}

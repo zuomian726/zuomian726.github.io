@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c0d1a">
   <title>watson · Backend Engineer &amp; Game Developer</title>
-  <meta name="description" content="I’m an old-school programmer with a soft spot for retro games. I got my start in PHP. Lately I’ve been so hooked on vibe coding that I’ve put my pixel self in a game.">
+  <meta name="description" content="I’m an old-school programmer with a soft spot for retro games. I used to scour every corner of a map for secrets. Now I get to hide them.">
   <link rel="canonical" href="https://zuomian726.github.io/">
   <meta property="og:title" content="watson · Backend Engineer &amp; Game Developer">
   <meta property="og:image" content="https://zuomian726.github.io/assets/watson.webp">
-  <meta property="og:description" content="A backend engineer with a soft spot for retro games. Explore After School, Mengzi Story and Rotten Academy.">
+  <meta property="og:description" content="I’m an old-school programmer with a soft spot for retro games. I used to scour every corner of a map for secrets. Now I get to hide them.">
   <link rel="icon" href="assets/w.svg">
-  <link rel="stylesheet" href="portfolio.css?v=story">
-  <script defer src="portfolio.js?v=story"></script>
+  <link rel="stylesheet" href="portfolio.css?v=detour">
+  <script defer src="portfolio.js?v=detour"></script>
   <script defer src="arcade.js"></script>
 </head>
 <body id="top">
@@ -49,7 +49,7 @@
           <p class="hello"><span aria-hidden="true"></span><span data-key="hello">Hi, I’m</span></p>
           <h1><img src="assets/name.svg" alt="watson"></h1>
           <h2><span data-key="backend">Backend Engineer</span><i></i><span data-key="developer">Game Developer</span></h2>
-          <p class="intro"><span data-key="bio">I’m an old-school programmer with a soft spot for retro games. I got my start in PHP. Lately I’ve been so hooked on vibe coding that I’ve put my pixel self in a game.</span> <a href="#story"><span data-key="story">My story</span> ↘</a></p>
+          <p class="intro"><span data-key="bio">I’m an old-school programmer with a soft spot for retro games. I used to scour every corner of a map for secrets. Now I get to hide them.</span> <a href="#story"><span data-key="story">My story</span> ↘</a></p>
           <div class="ctas">
             <a href="#games" class="button main"><svg><use href="#pad"/></svg><span data-key="explore">Explore games</span></a>
             <a class="button outline" href="#arcade"><span aria-hidden="true">★</span><span data-key="arcade">Mini game</span></a>
@@ -122,17 +122,34 @@
     </section>
     <section class="wrap moments" id="story" aria-labelledby="story-title">
       <div class="story-copy">
-        <h2 id="story-title"><span aria-hidden="true">✦</span><span data-key="storyTitle">From PHP to Vibe Coding</span></h2>
-        <p data-key="storyPhp">My first PHP debugger was a line of code. I’d drop in <code>echo 1</code> and refresh. If a 1 showed up, I’d go a few lines further and add <code>echo 2</code>. If the page still said 1, I knew where to look. That’s what I mean by coding the old-fashioned way.</p>
-        <p data-key="storyGames">After years of backend work, I can look at an empty seat on a school bus and wonder which database table should store its status. While making After School, I caught myself asking a different question. What happened to the kid who sat there yesterday?</p>
-        <p data-key="storyAI">Then I got into vibe coding. I gave AI my avatar because I wanted to see what I’d look like running in pixels. That’s how I ended up in Star Dash, chasing stars in sunglasses. I still hit refresh every few lines. I used to be looking for a 1. Now I’m sneaking in one more round.</p>
+        <h2 id="story-title"><span aria-hidden="true">✦</span><span data-key="storyTitle">The sign says right. I go left.</span></h2>
+        <p data-key="storyDetour">The village elder begs me to hurry east to the castle. I nod solemnly, step outside and head west. I hug every wall, try every door and walk straight into the first waterfall I see. Twice, just in case.</p>
+        <p data-key="storyCoin">Sometimes a ten-minute detour earns me a single gold coin. I love that little chime. It feels like the person who hid the coin all those years ago just reached through the screen to give me a high five.</p>
+        <p data-key="storyRetro">That’s what keeps me coming back to retro games. A few blue pixels flicker and I can hear the river. A tiny figure on a bridge says “See you tomorrow,” and now I’ve got plans for tomorrow.</p>
+        <p data-key="storyMaking">Somewhere along the way I started redesigning games in my head. What if I missed the school bus? Could I follow the river to school? What if I met that classmate I’d been working up the nerve to talk to? Then it hit me. I’d been writing software for years. Why was I waiting for someone else to make this game?</p>
+        <p data-key="storyBridge">So I built that path into After School. You can catch the bus or walk along the river and cross the wooden bridge. If you like taking the long way, try that walk again when it snows.</p>
+        <p data-key="storyAI">Lately I’ve been into vibe coding. With a little help from AI, my avatar became the tiny runner in sunglasses in Star Dash. I used to say “One more round.” Now I say “One more playtest.” Sounds much more professional.</p>
+        <p data-key="storyHint">By the way, there’s a coin hidden on this page.</p>
         <a class="replay" href="#arcade"><span aria-hidden="true">★</span> <span data-key="storyPlay">Play Star Dash</span> ↑</a>
       </div>
       <div class="portrait" id="photos">
-        <a href="assets/outside-2.jpg" data-gallery="portrait" class="print">
-          <img src="assets/outside-2.jpg" loading="lazy" width="1280" height="1706" alt="watson">
-          <span aria-hidden="true">watson <b>♥</b></span>
-        </a>
+        <div class="keepsake">
+          <a href="assets/outside-2.jpg" data-gallery="portrait" class="print">
+            <img src="assets/outside-2.jpg" loading="lazy" width="1280" height="1706" alt="watson">
+            <span aria-hidden="true">watson <b>♥</b></span>
+          </a>
+          <button type="button" id="coin" aria-expanded="false" aria-controls="coin-note" aria-label="Pick up the coin" hidden>
+            <svg viewBox="0 0 16 18" shape-rendering="crispEdges" aria-hidden="true">
+              <path fill="#481f37" d="M5 0h6v1h2v2h2v3h1v6h-1v3h-2v2h-2v1H5v-1H3v-2H1v-3H0V6h1V3h2V1h2z"/>
+              <path fill="#d57022" d="M5 1h6v1h2v2h1v2h1v6h-1v2h-1v2h-2v1H5v-1H3v-2H2v-2H1V6h1V4h1V2h2z"/>
+              <path fill="#ffdf46" d="M5 1h5v1h2v2h1v2h1v5h-1v2h-1v2h-2v1H5v-1H3v-2H2v-2H1V6h1V4h1V2h2z"/>
+              <path fill="#fff6a1" d="M5 1h5v1H5v2H3v2H2V4h1V2h2zM4 6h1v4H4zM8 13h3v1H8z"/>
+              <path fill="#ad4a22" d="M7 4h3v9H6v-2h1V7H6V6h1z"/>
+              <path fill="#fff17a" d="M8 5h1v6H8z"/>
+            </svg>
+          </button>
+        </div>
+        <div id="coin-note" role="status" aria-live="polite"></div>
       </div>
     </section>
   </main>

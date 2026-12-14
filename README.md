@@ -12,7 +12,7 @@
   <a href="https://zuomian726.github.io/?lang=zh">中文</a>
 </p>
 
-I’m an old-school programmer with a soft spot for retro games. I got my start in PHP. Lately I’ve been so hooked on vibe coding that I’ve put my pixel self in a game. [Read my story](https://zuomian726.github.io/#story)
+I’m an old-school programmer with a soft spot for retro games. I used to scour every corner of a map for secrets. Now I get to hide them. [Read my story](https://zuomian726.github.io/#story)
 
 [Visit my portfolio](https://zuomian726.github.io/) · [Play Star Dash](https://zuomian726.github.io/#arcade)
 
