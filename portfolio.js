@@ -10,6 +10,9 @@ const languages = {
     bio: "I’m an old-school programmer with a soft spot for retro games. I used to scour every corner of a map for secrets. Now I get to hide them.",
     schoolText: "On day one, you pick a window seat on the school bus. A term later, you look straight to the back row. Four years at Maplewood High, and every day at three you get to decide where to go and who to wait for.",
     mengziText: "“I’ll be right back,” said your teacher. Three readings later, she’s still missing. The playground is crawling with zombies! Rescue 24 friends across eight stages with a little help from flying book pages and a packed lunch.",
+    compliments: "Compliments in Mandarin",
+    listen: "Try the voices",
+    kuakuaText: "Spent all day on the couch? “You just took gold in competitive lounging!” Choose from 70 situations and five voices to hear one of 5,500 compliments for yourself or someone you love.",
     academyText: "Your first day. Two hundred yuan from Mum, a keycard for room 407 and a photo with your three new roommates. Three years from now, will all four of you be in the graduation picture?",
     storyTitle: "The sign says right. I go left.",
     storyDetour: "The village elder begs me to hurry east to the castle. I nod solemnly, step outside and head west. I hug every wall, try every door and walk straight into the first waterfall I see. Twice, just in case.",
@@ -28,6 +31,9 @@ const languages = {
     bio: "Ich bin Programmierer der alten Schule und liebe Retrospiele. Früher habe ich jeden Winkel der Karte nach Geheimnissen abgesucht. Jetzt darf ich sie selbst verstecken.",
     schoolText: "Am ersten Tag nimmst du im Schulbus einen Fensterplatz. Ein Halbjahr später schaust du zuerst in die letzte Reihe. Vier Jahre an der Maplewood High. Jeden Tag um drei entscheidest du, wohin du gehst und auf wen du wartest.",
     mengziText: "Die Lehrerin wollte gleich zurück sein. Jetzt steht sie mitten unter Zombies! Rette in acht Leveln 24 Menschen. Fliegende Buchseiten und ein Pausenbrot helfen dir dabei.",
+    compliments: "Komplimente auf Mandarin",
+    listen: "Stimmen anhören",
+    kuakuaText: "Den ganzen Tag auf dem Sofa verbracht? „Gold im Stillhalten, und das mit null Schritten!“ Wähle aus 70 Situationen und fünf Stimmen und hör dir eines von 5.500 Komplimenten an. Für dich oder für jemanden, den du magst.",
     academyText: "200 Yuan von Mama, die Schlüsselkarte für Zimmer 407 und ein Foto mit deinen drei neuen Mitbewohnern. Seid ihr in drei Jahren auf dem Abschlussfoto noch zu viert?",
     storyTitle: "Der Pfeil zeigt nach rechts. Ich gehe links.",
     storyDetour: "Der Dorfälteste bittet mich, sofort zur Burg im Osten zu eilen. Ich nicke ernst, verlasse das Dorf und laufe nach Westen. Ich taste jede Mauer ab, probiere jede Tür und renne geradewegs in den ersten Wasserfall. Zur Sicherheit zweimal.",
@@ -46,6 +52,9 @@ const languages = {
     bio: "Soy programador de la vieja escuela y fan de los juegos retro. Antes recorría cada rincón del mapa en busca de secretos. Ahora me toca esconderlos.",
     schoolText: "El primer día eliges la ventanilla del autobús. Un semestre más tarde, miras primero hacia la última fila. Cuatro años en Maplewood High y cada tarde a las tres decides adónde ir y a quién esperar.",
     mengziText: "La profe dijo que volvía enseguida. ¡Ahora la rodean zombis en el patio! Con páginas que vuelan y una buena merienda, rescata a 24 personas a lo largo de ocho niveles.",
+    compliments: "Cumplidos en chino mandarín",
+    listen: "Probar las voces",
+    kuakuaText: "¿Todo el día en el sofá? «¡Medalla de oro en la final de inmovilidad, sin dar un solo paso!» Elige entre 70 situaciones y cinco voces para escuchar uno de los 5500 cumplidos. Dedícaselo a alguien que quieras o guárdatelo para ti.",
     academyText: "200 yuanes de mamá, la tarjeta de la habitación 407 y una foto con tus tres nuevos compañeros. ¿Seguiréis juntos en la foto de graduación dentro de tres años?",
     storyTitle: "La flecha indica la derecha. Yo voy a la izquierda.",
     storyDetour: "El anciano de la aldea me ruega que corra al castillo del este. Asiento con cara seria, salgo de la aldea y me voy al oeste. Recorro cada muro, pruebo cada puerta y me meto de cabeza en la primera cascada que veo. Dos veces, por si acaso.",
@@ -64,6 +73,9 @@ const languages = {
     bio: "Je suis développeur de la vieille école et fan de jeux rétro. Avant, je fouillais chaque recoin de la carte à la recherche de secrets. Maintenant, c’est moi qui les cache.",
     schoolText: "Le premier jour, tu choisis une place près de la fenêtre du bus. Un semestre plus tard, tu regardes d’abord le dernier rang. Quatre ans à Maplewood High et chaque jour, à 15 h, tu décides où aller et qui attendre.",
     mengziText: "La maîtresse devait revenir tout de suite. La voilà encerclée de zombies dans la cour ! Des pages volantes et un bon goûter t’aideront à sauver 24 personnes en huit niveaux.",
+    compliments: "Compliments en mandarin",
+    listen: "Écouter les voix",
+    kuakuaText: "Toute la journée sur le canapé ? « Médaille d’or de l’immobilité, sans faire un seul pas ! » Choisis parmi 70 situations et cinq voix pour écouter l’un des 5 500 compliments, pour toi ou pour quelqu’un que tu aimes.",
     academyText: "200 yuans de maman, la carte de la chambre 407 et une photo avec tes trois camarades de chambrée. Serez-vous encore quatre sur la photo de fin d’études dans trois ans ?",
     storyTitle: "La flèche indique la droite. Je pars à gauche.",
     storyDetour: "Le doyen du village me supplie de filer au château, à l’est. Je hoche gravement la tête, je sors du village et je fonce à l’ouest. Je longe tous les murs, j’essaie toutes les portes et je me jette dans la première cascade venue. Deux fois, au cas où.",
@@ -82,6 +94,9 @@ const languages = {
     bio: "レトロゲームが大好きな古参プログラマーです。昔はマップの隅々まで秘密を探して回っていました。今は僕が隠す番です。",
     schoolText: "初めて乗ったスクールバスでは窓際の席を探した。学期が終わる頃、真っ先に見るのは一番後ろの席。メープルウッド高校での4年間、午後3時からどこへ行くか、誰を待つかは君次第。",
     mengziText: "すぐ戻ると言った先生が、校庭でゾンビに囲まれていた！ 飛び交う本のページとお弁当を味方に、8つのステージで24人を救おう。",
+    compliments: "中国語でほめるゲーム",
+    listen: "声を聴き比べる",
+    kuakuaText: "一日中ごろごろしてた？「一歩も動かず、じっとしてる選手権で金メダル！」70のシーンと5種類の声から選んで、5,500通りのほめ言葉を聴いてみよう。大切な人にも、がんばった自分にも。",
     academyText: "母さんからの200元と407号室のカードキー。新しいルームメイト3人と初めての記念撮影。3年後の卒業写真にも、4人そろって写っているかな？",
     storyTitle: "矢印は右。僕は左へ。",
     storyDetour: "村長に「勇者よ、急いで東の城へ！」と頼まれたら、神妙な顔でうなずきます。村を出たら西へ直行。壁沿いに歩いて、扉は全部開けてみる。滝を見つけたら、もちろん突っ込みます。念のため二回。",
@@ -100,6 +115,9 @@ const languages = {
     bio: "레트로 게임을 좋아하는 베테랑 프로그래머입니다. 예전엔 숨겨진 보물을 찾아 맵 구석구석을 뒤졌어요. 이제는 제가 숨길 차례예요.",
     schoolText: "첫날에는 통학 버스 창가 자리를 골랐다. 한 학기가 지나자 가장 먼저 뒷자리를 바라본다. 메이플우드 고등학교에서 보내는 4년, 매일 오후 3시에 어디로 갈지 누구를 기다릴지 정해 보자.",
     mengziText: "금방 돌아오겠다던 선생님이 운동장에서 좀비에게 포위됐다! 날아다니는 책장과 따뜻한 도시락의 도움을 받아 여덟 스테이지에서 24명을 구하자.",
+    compliments: "중국어 칭찬 게임",
+    listen: "목소리 미리 듣기",
+    kuakuaText: "하루 종일 소파에 누워 있었나요? “한 발짝도 안 움직이고 가만히 있기 대회에서 금메달을 땄어요!” 상황 70가지와 목소리 5가지 중에서 골라 칭찬을 들어 보세요. 소중한 사람과 나를 위한 칭찬 5,500개가 기다려요.",
     academyText: "엄마가 주신 200위안과 407호 카드 키. 새 룸메이트 세 명과 찍은 첫 사진. 3년 뒤 졸업 사진에도 넷이 함께 있을까?",
     storyTitle: "화살표는 오른쪽, 나는 왼쪽",
     storyDetour: "촌장님이 “용사여, 어서 동쪽 성으로 가시오!”라고 하면 진지하게 고개를 끄덕입니다. 그리고 마을을 나서자마자 서쪽으로 달려요. 벽을 따라 걷고 문은 하나하나 열어 봅니다. 폭포가 보이면 일단 뛰어들죠. 혹시 모르니 두 번.",
@@ -118,6 +136,9 @@ const languages = {
     bio: "Sou programador da velha guarda e fã de jogos retrô. Antes eu vasculhava cada canto do mapa atrás de segredos. Agora é a minha vez de escondê-los.",
     schoolText: "No primeiro dia, você escolhe a janela do ônibus escolar. Um semestre depois, olha primeiro para a última fileira. São quatro anos em Maplewood High. Todo dia às três, você decide aonde ir e por quem esperar.",
     mengziText: "A professora disse que já voltava. Agora está cercada de zumbis na quadra! Conte com páginas voadoras e um lanche para resgatar 24 pessoas em oito fases.",
+    compliments: "Elogios em mandarim",
+    listen: "Ouvir as vozes",
+    kuakuaText: "Passou o dia todo no sofá? “Você ganhou ouro na prova de ficar parado sem dar um único passo!” Escolha entre 70 situações e cinco vozes para ouvir um dos 5.500 elogios. Pode ser para você ou para alguém que você ama.",
     academyText: "Duzentos yuans da sua mãe, o cartão do quarto 407 e uma foto com três novos colegas de quarto. Daqui a três anos, os quatro vão aparecer na foto de formatura?",
     storyTitle: "A seta aponta para a direita. Eu vou para a esquerda.",
     storyDetour: "O ancião da aldeia pede que eu corra até o castelo a leste. Faço que sim com a cabeça, todo sério, saio da aldeia e corro para oeste. Vou rente a cada muro, tento abrir todas as portas e me jogo na primeira cachoeira. Duas vezes, por via das dúvidas.",
@@ -136,6 +157,9 @@ const languages = {
     bio: "Я программист старой школы и любитель ретроигр. Раньше я обыскивал каждый уголок карты в поисках секретов. Теперь моя очередь их прятать.",
     schoolText: "В первый день в школьном автобусе ты ищешь место у окна. Через семестр первым делом смотришь на задний ряд. Четыре года в школе Мейплвуд, и каждый день в три часа ты решаешь, куда пойти и кого подождать.",
     mengziText: "Учительница обещала скоро вернуться, а теперь она в окружении зомби на стадионе! Летающие страницы учебника и вкусный обед помогут спасти 24 человека за восемь уровней.",
+    compliments: "Комплименты на китайском",
+    listen: "Послушать голоса",
+    kuakuaText: "Весь день на диване? «Золото на чемпионате по неподвижности! И ни одного шага!» Выбери одну из 70 ситуаций и один из пяти голосов. В игре 5 500 комплиментов для тебя и тех, кто тебе дорог.",
     academyText: "Мама оставила тебе 200 юаней. В руках ключ от комнаты 407 и первое фото с тремя соседями. Через три года вы все четверо будете на выпускном снимке?",
     storyTitle: "Стрелка направо, а я налево",
     storyDetour: "Староста умоляет меня поспешить в замок на востоке. Я с серьёзным видом киваю, выхожу из деревни и бегу на запад. Проверяю каждую стену, дёргаю все двери и с разбегу ныряю в первый же водопад. На всякий случай дважды.",
@@ -156,6 +180,10 @@ const languages = {
     schoolText: "开学第一天，你在校车上挑了个靠窗的座位。一个学期后，你上车先看向最后一排。枫木高中的四年里，每天下午三点，去哪儿、等谁，都由你决定。",
     mengzi: "萌子物语",
     mengziText: "老师说去去就回，课文读了三遍也没见人。跑到操场一看，老师被丧尸围住了！冲进黄圈救人，带上会飞的书页和暖心便当，闯过八关，救回 24 位师生。",
+    kuakua: "夸夸有理！",
+    compliments: "有声夸夸小游戏",
+    listen: "配音试听",
+    kuakuaText: "躺了一整天？「恭喜你以零步优势，拿下本届静止组冠军！」从 70 个场景里挑一个，让漏电机器人念给你听。5 种声音，5,500 句夸夸，送给在乎的人，也留一句给自己。",
     academy: "不良学院",
     academyText: "开学第一天，兜里有妈妈留下的 200 元，手里是 407 的寝室卡。你和三位室友拍下了第一张合照。三年后，毕业照里还会是你们四个吗？",
     storyTitle: "路牌指右，我偏要往左",
@@ -175,7 +203,7 @@ const lang = [new URLSearchParams(location.search).get('lang'), 'en']
   .find(l => Object.hasOwn(languages,l))
 const t = languages[lang]
 {
-  const copy = {school:'After School',mengzi:'Mengzi Story',academy:'Rotten Academy',...t}
+  const copy = {school:'After School',mengzi:'Mengzi Story',kuakua:'KuaKua',academy:'Rotten Academy',...t}
   labels.forEach((key,i) => { copy[key] = t.menu[i] })
   all('[data-key]').forEach(node => { if (copy[node.dataset.key]) node.textContent = copy[node.dataset.key] })
   document.documentElement.lang = lang==='zh'?'zh-CN':lang
@@ -228,7 +256,7 @@ function play(e) {
   video.src = link.href
   video.play().catch(()=>{video.controls=true})
 }
-all('.art').forEach(link=>{link.onclick=play})
+all('[data-film]').forEach(link=>{link.onclick=play})
 $('#wechat').onclick=e=>{
   if(!intercept(e))return
   e.preventDefault()
