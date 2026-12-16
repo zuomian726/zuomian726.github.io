@@ -222,7 +222,7 @@ const t = languages[lang]
 
 all('[data-dest]').forEach(a=>{
   const href = new URL(a.href)
-  href.searchParams.set('lang', a.dataset.dest==='school' && lang !== 'zh' ? 'en' : lang)
+  href.searchParams.set('lang', ['school','ios'].includes(a.dataset.dest) && lang !== 'zh' ? 'en' : lang)
   a.href = href
 })
 
