@@ -68,6 +68,10 @@ article{overflow:hidden;background:var(--panel);border:1px solid var(--border);b
 #kuakua{grid-column:1/-1;scroll-margin-top:24px}
 #kuakua .category span,#kuakua .watch svg{color:#ffda77}
 #kuakua .watch svg{font-size:18px}
+#kuakua .store{background:var(--text);color:var(--bg);box-shadow:0 4px #b6a796}
+#kuakua .store:hover{background:white}
+#kuakua .more-links{display:flex;gap:inherit;flex-wrap:wrap}
+#kuakua-ios{margin-top:15px;font-size:14px;color:var(--light);line-height:1.5}
 @media(min-width:821px){
  #kuakua{display:grid;grid-template-columns:1fr 1fr;align-items:center}
 }
