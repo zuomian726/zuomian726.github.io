@@ -8,7 +8,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #fcb871;outline-offset:4p
 svg{display:block;width:1em;height:1em;flex:none}
 .symbols,[hidden]{display:none!important}
 .wrap{width:min(1160px,88%);margin:auto}
-.bar,nav,nav a,.brand,#language,.profile,.button,.hero h2,.hello,.games h2,.moments h2,h3 a,.links,.links a,.watch,.soon,.foot,#languages,.dialogBar,.paging{display:flex;align-items:center}
+.bar,nav,nav a,.brand,#language,.profile,.button,.hero h2,.hello,.games h2,.moments h2,h3 a,.links,.links a,.watch,.edition,.foot,#languages,.dialogBar,.paging{display:flex;align-items:center}
 header{position:relative;z-index:2;background:#0c0e1e;border-bottom:1px solid #ffffff16}
 .bar{justify-content:space-between;min-height:76px;gap:26px}
 .brand{gap:11px;font-size:23px;font-weight:850;letter-spacing:-1px}
@@ -89,10 +89,12 @@ h3 svg{font-size:18px;color:var(--dim)}
 .links{margin-top:auto;gap:15px 21px;flex-wrap:wrap;font-size:15px;font-weight:650}
 .links a:not(.button){gap:4px;min-height:36px}
 .links .button{font-size:15px;min-height:41px;padding:0 15px;gap:9px}
-.upcoming{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;padding:26px}
-.upcoming .details{padding:6px}
-.soon{align-self:flex-start;gap:9px;font:700 14px/1.4 monospace;letter-spacing:.04em;color:#ffbf84}
-.soon i{width:8px;height:8px;background:#ff9a67;box-shadow:0 0 12px #ff643c99}
+.academy{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;padding:26px}
+.academy .details{padding:6px;min-width:0}
+.academy .links{margin-top:18px;gap:12px 18px}
+.academy .links a{white-space:nowrap}
+.edition{align-self:flex-start;gap:9px;font:700 14px/1.4 monospace;letter-spacing:.04em;color:#ffbf84}
+.edition i{width:8px;height:8px;background:#ff9a67;box-shadow:0 0 12px #ff643c99}
 #featured{border-radius:10px}
 #featured img{object-fit:contain;background:#101120}
 #featured span{font-size:24px;line-height:1;padding:7px}
@@ -138,8 +140,8 @@ figcaption{font-size:15px;margin-top:12px;line-height:1.5}
  .bar{gap:18px}
  nav{gap:20px}
  .details{padding:22px 20px 25px}
- .upcoming{padding:20px}
- .upcoming .details{padding:0}
+ .academy{padding:20px}
+ .academy .details{padding:0}
  .links{gap:12px 17px}
  .foot{flex-wrap:wrap}
  #languages{order:3;width:100%;margin-top:12px}
@@ -154,12 +156,13 @@ figcaption{font-size:15px;margin-top:12px;line-height:1.5}
  .intro{font-size:16px}
  .button{padding-inline:16px}
  .collection{gap:16px}
- .upcoming{grid-template-columns:1fr}
- .upcoming .details{display:contents}
- .upcoming h3{margin:0}
- .upcoming .desc{margin:0}
+ .academy{grid-template-columns:1fr}
+ .academy .details{display:contents}
+ .academy h3{margin:0}
+ .academy .desc{margin:0}
  #featured{grid-row:4}
  #stills{grid-row:5}
+ .academy .links{margin-top:3px}
  #language{padding-left:16px}
 }
 @media(max-width:720px){
@@ -197,10 +200,10 @@ figcaption{font-size:15px;margin-top:12px;line-height:1.5}
  #choices{right:0;top:calc(100% + 12px)}
  .links{font-size:14px}
  .links .button{font-size:14px;min-height:39px}
- .upcoming{gap:12px}
- .upcoming h3{margin-top:3px}
+ .academy{gap:12px}
+ .academy h3{margin-top:3px}
  .desc{margin-bottom:18px}
- .details,.upcoming{padding:18px 16px 23px}
+ .details,.academy{padding:18px 16px 23px}
  #stills{gap:4px}
 }
 @media(max-width:390px){
