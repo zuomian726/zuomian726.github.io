@@ -131,8 +131,10 @@ body:has(dialog[open]){overflow:hidden}
 :is(.dialogBar,.paging) button{flex:none;width:38px;height:36px;border-radius:9px;font-size:23px;background:#343653}
 :is(.dialogBar,.paging) button:hover{background:#565b83}
 video{width:min(1050px,85vw);max-height:70dvh;background:#000}
-#large,figure img{max-height:69dvh;width:auto;object-fit:contain;margin:auto}
-figure{max-width:430px;text-align:center}
+#large{max-height:69dvh;width:auto;object-fit:contain;margin:auto}
+figure{width:430px;max-width:100%;text-align:center}
+figure a{display:block;max-width:max(170px,94dvh - 140px);margin:auto}
+figure img{width:100%;aspect-ratio:1}
 figcaption{font-size:15px;margin-top:12px;line-height:1.5}
 @media(min-width:1600px){.scene img{mask-image:linear-gradient(90deg,transparent,#000 36%,#000 89%,transparent)}}
 @media(max-width:1040px){
