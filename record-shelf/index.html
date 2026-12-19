@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f6ef">
+<meta name="description" content="唱片架使用帮助与隐私政策。Record Shelf support and privacy for iPhone, iPad, Apple Watch and Apple TV.">
+<title>唱片架 · 使用帮助与隐私政策 | Record Shelf · Support &amp; Privacy</title>
+<link rel="icon" href="data:,">
+<script>
+  const language = new URLSearchParams(location.search).get('lang') || navigator.language;
+  document.documentElement.lang = /^zh/i.test(language) ? 'zh-Hans' : 'en';
+</script>
+<style>
+* { box-sizing: border-box }
+:root { --ink: #162f3d; --blue: #105785; --line: #cfd6d3; --paper: #f8f6ef }
+html { scroll-padding-top: 78px }
+html[lang="en"] [lang="zh-Hans"], html[lang="zh-Hans"] [lang="en"] { display: none }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 17px/1.7 system-ui,-apple-system,sans-serif }
+main, nav, footer { max-width: 960px; padding-inline: clamp(20px,5vw,58px); margin: auto }
+a { color: var(--blue); text-underline-offset: 4px; text-decoration-thickness: 1px }
+a:hover { color: #93412c }
+:focus-visible { outline: 3px solid #2178b8; outline-offset: 4px }
+.bar { position: sticky; top: 0; z-index: 1; background: var(--paper) }
+nav, footer { display: flex; align-items: center; gap: clamp(15px,4vw,30px); font-size: 15px }
+nav { min-height: 64px; font-weight: 650 }
+nav a { text-decoration: none; color: inherit }
+nav a:hover { text-decoration: underline }
+#language { margin-left: auto; background: transparent; color: var(--blue); padding: 8px 15px; border: 1px solid #9fafb2; border-radius: 50px; font: inherit; cursor: pointer }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: clamp(24px,5vw,48px) 0; border-block: 1px solid var(--line) }
+h1,h2,h3,p { margin: 0 }
+h1 { font-size: clamp(45px,7vw,80px); line-height: 1.08; letter-spacing: -.045em; font-weight: 780 }
+html[lang="en"] h1 { font-size: clamp(36px,6.4vw,68px) }
+header p { margin-top: 11px; font-size: clamp(16px,2.1vw,21px); color: #48606a }
+.art { position: relative; flex: 0 0 34%; max-width: 270px; aspect-ratio: 1.45; transform: rotate(-7deg); filter: drop-shadow(1px 8px 8px #162f3d26) }
+.art::before, .art::after { content: ""; position: absolute; height: 100%; aspect-ratio: 1 }
+.art::before {
+  right: 0; border-radius: 50%;
+  background: radial-gradient(circle, var(--paper) 2%, #c75e3f 2.5% 6%, #ffbd83 6.5% 19%, transparent 19.5%),
+    repeating-radial-gradient(circle, #ffffff17 0 1px, transparent 1px 3px),
+    conic-gradient(#0d2030, #506070 14%, #0d2030 24% 53%, #506070 64%, #0d2030 77%);
+}
+.art::after {
+  left: 0; border-radius: 3%;
+  background: radial-gradient(ellipse 89% 38% at 81% 109%, #174468 99%, transparent 100%),
+    radial-gradient(ellipse 105% 45% at 14% 109%, #367aa1 99%, transparent 100%),
+    linear-gradient(transparent 58%, #a3c8d0 58%),
+    radial-gradient(circle at 68% 49%, #ffdeb0 17%, transparent 17.5%),
+    linear-gradient(#7aabce, #ffaf81 58%);
+  box-shadow: inset 0 0 0 1px #10233014, 2px 0 3px #0002;
+}
+section { padding-block: 34px; border-bottom: 1px solid var(--line) }
+h2 { font-size: clamp(26px,4.2vw,35px); line-height: 1.25; letter-spacing: -.03em }
+h3 { font-size: 17px; line-height: 1.55 }
+section p { color: #304752 }
+p + p { margin-top: .6em }
+.row { display: grid; grid-template-columns: 24% minmax(0,1fr); gap: 4%; margin-top: 24px }
+.contact { margin-top: 28px; background: #e2edeb; padding: 22px clamp(18px,3vw,28px); border-radius: 16px }
+.contact a { font-weight: 650; display: inline-block; margin-bottom: 6px }
+small, footer { color: #50636a; font-size: 14px }
+footer { justify-content: space-between; padding-block: 25px 45px }
+@media (max-width: 650px) {
+  body { font-size: 16px }
+  header { gap: 10px }
+  .art { flex-basis: 33% }
+  .row { display: block; margin-top: 20px }
+  h3 { margin-bottom: 5px }
+  section { padding-block: 27px }
+  nav { font-size: 14px; min-height: 58px; gap: 16px }
+  #language { padding-inline: 12px }
+}
+@media (max-width: 365px) {
+  nav { gap: 10px; font-size: 13px }
+  #language { padding-inline: 9px }
+  header p { font-size: 14px }
+}
+</style>
+</head>
+<body id="top">
+<div class="bar">
+  <nav>
+    <a href="#help"><span lang="zh-Hans">使用帮助</span><span lang="en">Support</span></a>
+    <a href="#privacy"><span lang="zh-Hans">隐私政策</span><span lang="en">Privacy policy</span></a>
+    <button type="button" id="language"><span lang="zh-Hans">English</span><span lang="en">简体中文</span></button>
+  </nav>
+</div>
+<main>
+  <header>
+    <div>
+      <h1><span lang="zh-Hans">唱片架</span><span lang="en">Record Shelf</span></h1>
+      <p lang="zh-Hans">使用帮助与隐私政策</p>
+      <p lang="en">Support &amp; privacy</p>
+    </div>
+    <div class="art" aria-hidden="true"></div>
+  </header>
+
+  <section id="help">
+    <h2><span lang="zh-Hans">从第一张唱片开始</span><span lang="en">Play your first record</span></h2>
+    <div class="row">
+      <h3>iPhone / iPad</h3>
+      <p lang="zh-Hans">左右滑动大封面挑选专辑，点开封面，再点唱片或播放键。顶部可以切换黑胶、磁带和 CD。内置的 12 段原创音乐可离线试听，无需登录或授权。</p>
+      <p lang="en">Swipe the large cover to browse albums. Tap a cover, then the record or Play. Switch between vinyl, tape and CD at the top. The 12 original samples play offline without signing in or granting music access.</p>
+    </div>
+    <div class="row">
+      <h3><span lang="zh-Hans">导入本机音乐</span><span lang="en">Add local music</span></h3>
+      <div lang="zh-Hans">
+        <p>在 iPhone 或 iPad 上打开「同步音乐」→「扫描本机音乐」。选「扫描本地资料库」可读取系统「音乐」中已下载的歌曲，无需复制音频。</p>
+        <p>也可以选择音频文件或音乐文件夹。文件夹扫描会包含子文件夹。请先下载云端文件，确认音频可播放并留出存放副本的空间。受保护或损坏的文件可能会跳过。</p>
+      </div>
+      <div lang="en">
+        <p>On iPhone or iPad, choose Sync Music → Scan for music on this device. Choose Scan local library to find tracks downloaded in the Music app without copying their audio.</p>
+        <p>You can also pick audio files or a music folder, including its subfolders. Download cloud files first and leave space for copies on your device. Protected or damaged tracks may be skipped.</p>
+      </div>
+    </div>
+    <div class="row">
+      <h3>Apple Music</h3>
+      <p lang="zh-Hans">在「同步音乐」中选 Apple Music 并按提示授权。如果歌曲缺失或无法播放，请先在系统「音乐」中检查登录、网络和曲目是否可用。在线播放完整曲目需要符合条件的 Apple Music 订阅，曲库因地区而异。</p>
+      <p lang="en">Choose Apple Music in Sync Music and allow access when prompted. If a track is missing or won’t play, check your connection and sign-in, then try the track in Music. Streaming full catalog tracks requires an eligible Apple Music subscription. Availability varies by region.</p>
+    </div>
+    <div class="row">
+      <h3>Apple Watch</h3>
+      <p lang="zh-Hans">转动数码表冠翻专辑，点封面选曲或换材质。手表能独立播放原创试听，请按提示选择音频输出。播放 Apple Music 时，请在配对的 iPhone 上打开唱片架，授权并保持在前台。</p>
+      <p lang="en">Turn the Digital Crown to browse, then tap a cover to choose a track or finish. Samples play on the watch. Choose an audio output when prompted. For Apple Music, open Record Shelf on your paired iPhone, allow music access and keep the app in the foreground.</p>
+    </div>
+    <div class="row">
+      <h3>Apple TV</h3>
+      <p lang="zh-Hans">用遥控器方向键选专辑，按播放／暂停键试听。选择顶部的「封面墙」可一次浏览多张专辑。</p>
+      <p lang="en">Use the remote to browse albums and press Play/Pause to listen. Choose Cover Wall at the top to see several covers at once.</p>
+    </div>
+    <div class="contact">
+      <a href="mailto:wangoic@gmail.com?subject=Record%20Shelf">wangoic@gmail.com</a>
+      <p lang="zh-Hans">需要帮助时，请告诉开发者 watson 你的设备型号、系统版本和遇到问题的步骤。请勿发送密码、验证码或音乐文件。</p>
+      <p lang="en">For help, email watson with your device model, system version and the steps that led to the issue. Please leave out passwords, verification codes and music files.</p>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <h2><span lang="zh-Hans">唱片架隐私政策</span><span lang="en">Record Shelf privacy policy</span></h2>
+    <small>watson · <time datetime="2026-12-19">2026-12-19</time> · iPhone, iPad, Apple Watch, Apple TV</small>
+    <div class="row">
+      <h3><span lang="zh-Hans">开发者与数据</span><span lang="en">Developer access</span></h3>
+      <p lang="zh-Hans">唱片架无需注册。开发者不通过 App 收集、出售或分享个人数据。App 不上传你的音频或图片，没有广告、跟踪或第三方统计 SDK。开发者没有你的收藏副本。</p>
+      <p lang="en">Record Shelf requires no app account. The developer does not collect, sell or share personal data through the app. The app does not upload your audio or images and has no ads, tracking or third-party analytics SDKs. The developer has no copy of your collection.</p>
+    </div>
+    <div class="row">
+      <h3><span lang="zh-Hans">文件与封面</span><span lang="en">Files and artwork</span></h3>
+      <p lang="zh-Hans">在 iPhone 和 iPad 上，文件导入只读取你选定的音频、文件夹及其子文件夹，按需读取曲名、艺人、时长、内嵌封面及所选目录内的封面图片。用于去重的文件摘要、导入的音频副本和你手选的封面保存在本机。原文件保持不变。</p>
+      <p lang="en">File import on iPhone and iPad reads only the audio files or folders you choose, including subfolders. It can read titles, artists, duration, embedded artwork and cover images inside selected folders. File fingerprints for duplicate detection, imported audio copies and covers you pick stay in local app storage. Originals are unchanged.</p>
+    </div>
+    <div class="row">
+      <h3><span lang="zh-Hans">资料库与网络</span><span lang="en">Music access and network use</span></h3>
+      <div lang="zh-Hans">
+        <p>经你授权，唱片架通过 MusicKit 和系统媒体资料库接口读取曲目、专辑、歌单、可识别的喜爱歌曲列表、最近播放和封面。读取范围取决于你使用的功能和 Apple 提供的内容。同步只更新唱片架内的收藏。</p>
+        <p>搜索、补全专辑、获取封面和播放可能需要联网。App 会向 Apple 请求相关内容，请求可能包含搜索词、曲目标识、歌名、艺人或专辑名。Apple 按其<a href="https://www.apple.com/legal/privacy/data/zh-cn/apple-music/">《Apple Music 与隐私》</a>说明处理相关数据。</p>
+      </div>
+      <div lang="en">
+        <p>With your permission, Record Shelf uses MusicKit and system media library APIs to read tracks, albums, playlists, identifiable Favorite Songs lists, recently played music and artwork. What it reads depends on the feature you use and what Apple makes available. Sync updates only your collection in Record Shelf.</p>
+        <p>Search, album completion, artwork and playback may require a network connection. Requests to Apple may include search terms, track identifiers, titles, artists or album names. See <a href="https://www.apple.com/legal/privacy/data/en/apple-music/">Apple Music &amp; Privacy</a> for how Apple handles this data.</p>
+      </div>
+    </div>
+    <div class="row">
+      <h3><span lang="zh-Hans">设备与手表</span><span lang="en">Paired devices</span></h3>
+      <p lang="zh-Hans">每台设备分别保存收藏、喜欢标记和偏好。用手表遥控 Apple Music 时，手表通过 WatchConnectivity 向配对的 iPhone 发送播放指令、专辑和歌曲标识、曲序及版本信息。iPhone 可保存所选版本，负责播放并返回结果或当前歌曲标识。设备之间不传输音频文件。</p>
+      <p lang="en">Each device keeps its own collection, likes and preferences. For Apple Music remote control, the watch uses WatchConnectivity to send commands, album and song IDs, track position and edition details to the paired iPhone. The phone can save that edition, plays the music and replies with the result or current song ID. No audio files pass between devices.</p>
+    </div>
+    <div class="row">
+      <h3><span lang="zh-Hans">停止同步与撤销授权</span><span lang="en">Control access</span></h3>
+      <p lang="zh-Hans">在 iPhone 或 iPad 上完成首次同步后，已授权的资料库默认会在打开 App 时定期刷新。你可在「同步音乐」中关闭「打开时自动更新」和「补全资料库专辑」。封面可能单独更新。要撤销权限，请在系统设置的「隐私与安全性」→「媒体与 Apple Music」中关闭唱片架。撤销权限不会自动清除已保存的记录。</p>
+      <p lang="en">After the first sync on iPhone or iPad, the app periodically refreshes your authorized library on launch by default. In Sync Music, you can turn off Update automatically on launch and Add missing album tracks. Artwork can refresh separately. To revoke access, turn off Record Shelf in Settings → Privacy &amp; Security → Media &amp; Apple Music. Saved entries remain until removed.</p>
+    </div>
+    <div class="row">
+      <h3><span lang="zh-Hans">删除与恢复</span><span lang="en">Remove music</span></h3>
+      <p lang="zh-Hans">在 iPhone 或 iPad 播放页删除歌曲会移除该曲目的导入副本。通过「移出收藏」删除专辑的最后一个版本时，App 会清理整张专辑的导入副本。原文件和系统资料库不受影响。为避免同步或扫描再次导入已删歌曲，App 可在本机保留排除标识。可在搜索页「更多」中允许重新同步。</p>
+      <p lang="en">On iPhone or iPad, deleting a song from the player removes its imported copy. Using Remove from Collection on an album’s last edition removes the album’s imported copies. Original files and the system library are unaffected. Local identifiers can prevent deleted tracks from returning on the next sync or scan. Choose More in Search to allow them again.</p>
+    </div>
+    <div class="row">
+      <h3><span lang="zh-Hans">缓存与备份</span><span lang="en">Cache and backups</span></h3>
+      <p lang="zh-Hans">设备可缓存部分封面。Apple TV 的大型收藏会使用系统可清理的缓存和本机恢复副本，清理后可能需要重新同步。要清除某台设备的 App 本地数据，请在该设备上删除 App。系统备份取决于设备设置，开发者无法代为恢复或删除。请另行保留音乐原件。</p>
+      <p lang="en">Devices may cache artwork. Large Apple TV collections use a local recovery copy and a cache the system can clear. You may need to sync again. Delete the app on each device to clear its local app data. System backups depend on device settings. The developer cannot restore or delete them. Keep your original music files.</p>
+    </div>
+    <div class="row">
+      <h3><span lang="zh-Hans">联系与网站</span><span lang="en">Contact and website</span></h3>
+      <p lang="zh-Hans">如主动联系，邮箱地址和邮件内容仅用于处理你的请求，按需保留。可发邮件至 <a href="mailto:wangoic@gmail.com?subject=Record%20Shelf%20Privacy">wangoic@gmail.com</a> 咨询隐私问题或要求删除往来邮件。本页由 GitHub Pages 托管，访问请求按 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>处理。</p>
+      <p lang="en">If you email us, we use your address and message only to handle your request and keep them as needed for that purpose. Contact <a href="mailto:wangoic@gmail.com?subject=Record%20Shelf%20Privacy">wangoic@gmail.com</a> with privacy questions or to request deletion of correspondence. GitHub Pages hosts this page and handles visits under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <span>watson · Record Shelf</span>
+  <a href="#top"><span lang="zh-Hans">返回顶部 ↑</span><span lang="en">Back to top ↑</span></a>
+</footer>
+<script>
+  document.getElementById('language').addEventListener('click', () => {
+    const page = document.documentElement;
+    page.lang = page.lang === 'en' ? 'zh-Hans' : 'en';
+    const url = new URL(location.href);
+    url.searchParams.set('lang', page.lang === 'en' ? 'en' : 'zh');
+    if (url.protocol !== 'file:') history.replaceState(null, '', url);
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  });
+</script>
+</body>
+</html>
