@@ -14,9 +14,11 @@ const languages = {
     listen: "Try the voices",
     iosNote: "Free for iPhone and iPad in supported regions.",
     kuakuaText: "Spent all day on the couch? “You just took gold in competitive lounging!” Choose from 70 situations and five voices to hear one of 5,500 compliments for yourself or someone you love.",
-    academyDemo: "Playable demo · Campus chase",
+    academyDemo: "Playable demo · After-school mail",
     academyOffline: "Offline HTML",
-    academyText: "Your first day. Two hundred yuan from Mum, a keycard for room 407 and a photo with your three new roommates. Three years from now, will all four of you be in the graduation picture?",
+    academyText: "The school radio club has turned the bell into a song. They need you for the last three beats. Head to the campfire or take one more three-pointer? In the minigames, you and your three roommates from 407 can take on a hundred rivals.",
+    academyNote: "Each version saves separately. The Mac builds aren’t notarized by Apple.",
+    academyShots: ["Title screen","Full campus map","A three-point shot","Room 407 vs 100","Three beats by the fire"],
     storyTitle: "The sign says right. I go left.",
     storyDetour: "The village elder begs me to hurry east to the castle. I nod solemnly, step outside and head west. I hug every wall, try every door and walk straight into the first waterfall I see. Twice, just in case.",
     storyCoin: "Sometimes a ten-minute detour earns me a single gold coin. I love that little chime. It feels like the person who hid the coin all those years ago just reached through the screen to give me a high five.",
@@ -38,9 +40,11 @@ const languages = {
     listen: "Stimmen anhören",
     iosNote: "In unterstützten Regionen kostenlos für iPhone und iPad.",
     kuakuaText: "Den ganzen Tag auf dem Sofa verbracht? „Gold im Stillhalten, und das mit null Schritten!“ Wähle aus 70 Situationen und fünf Stimmen und hör dir eines von 5.500 Komplimenten an. Für dich oder für jemanden, den du magst.",
-    academyDemo: "Demo · Verfolgung auf dem Schulhof",
+    academyDemo: "Demo · Schulpost",
     academyOffline: "Offline-HTML",
-    academyText: "200 Yuan von Mama, die Schlüsselkarte für Zimmer 407 und ein Foto mit deinen drei neuen Mitbewohnern. Seid ihr in drei Jahren auf dem Abschlussfoto noch zu viert?",
+    academyText: "Das Schulradio hat aus dem Pausengong ein Lied gemacht. Für die letzten drei Schläge fehlt noch jemand. Gehst du ans Lagerfeuer oder versuchst du noch einen Dreier? Im Minispiel tretet ihr vier aus Zimmer 407 gegen hundert an.",
+    academyNote: "Jede Version hat eigene Spielstände. Die Mac-Versionen sind nicht von Apple notarisiert.",
+    academyShots: ["Titelbild","Gesamter Campus","Dreier auf dem Basketballplatz","Zimmer 407 gegen 100","Drei Schläge am Lagerfeuer"],
     storyTitle: "Der Pfeil zeigt nach rechts. Ich gehe links.",
     storyDetour: "Der Dorfälteste bittet mich, sofort zur Burg im Osten zu eilen. Ich nicke ernst, verlasse das Dorf und laufe nach Westen. Ich taste jede Mauer ab, probiere jede Tür und renne geradewegs in den ersten Wasserfall. Zur Sicherheit zweimal.",
     storyCoin: "Manchmal finde ich nach zehn Minuten Umweg eine einzige Goldmünze. Ich liebe dieses leise Klingeln. Als würde mir die Person, die sie vor Jahren versteckt hat, durch den Bildschirm hindurch die Hand zum Abklatschen reichen.",
@@ -62,9 +66,11 @@ const languages = {
     listen: "Probar las voces",
     iosNote: "Gratis para iPhone y iPad en las regiones disponibles.",
     kuakuaText: "¿Todo el día en el sofá? «¡Medalla de oro en la final de inmovilidad, sin dar un solo paso!» Elige entre 70 situaciones y cinco voces para escuchar uno de los 5500 cumplidos. Dedícaselo a alguien que quieras o guárdatelo para ti.",
-    academyDemo: "Demo · Persecución en el campus",
+    academyDemo: "Demo · Cartas de clase",
     academyOffline: "HTML sin conexión",
-    academyText: "200 yuanes de mamá, la tarjeta de la habitación 407 y una foto con tus tres nuevos compañeros. ¿Seguiréis juntos en la foto de graduación dentro de tres años?",
+    academyText: "La radio del cole convirtió el timbre en una canción. Te necesitan para los últimos tres tiempos. ¿Vas a la fogata o pruebas otro triple? En los minijuegos, los cuatro de la 407 pueden enfrentarse a cien rivales.",
+    academyNote: "Cada versión guarda su propia partida. Las versiones para Mac no están notarizadas por Apple.",
+    academyShots: ["Pantalla de inicio","Mapa del campus","Tiro de tres","Habitación 407 contra 100","Tres tiempos junto al fuego"],
     storyTitle: "La flecha indica la derecha. Yo voy a la izquierda.",
     storyDetour: "El anciano de la aldea me ruega que corra al castillo del este. Asiento con cara seria, salgo de la aldea y me voy al oeste. Recorro cada muro, pruebo cada puerta y me meto de cabeza en la primera cascada que veo. Dos veces, por si acaso.",
     storyCoin: "A veces, después de diez minutos de rodeo, el cofre solo tiene una moneda de oro. Me encanta ese tintineo. Es como si la persona que la escondió hace años atravesara la pantalla para chocar esos cinco conmigo.",
@@ -86,9 +92,11 @@ const languages = {
     listen: "Écouter les voix",
     iosNote: "Gratuit sur iPhone et iPad dans les régions où l’app est disponible.",
     kuakuaText: "Toute la journée sur le canapé ? « Médaille d’or de l’immobilité, sans faire un seul pas ! » Choisis parmi 70 situations et cinq voix pour écouter l’un des 5 500 compliments, pour toi ou pour quelqu’un que tu aimes.",
-    academyDemo: "Démo · Course-poursuite sur le campus",
+    academyDemo: "Démo · Courrier du soir",
     academyOffline: "HTML hors ligne",
-    academyText: "200 yuans de maman, la carte de la chambre 407 et une photo avec tes trois camarades de chambrée. Serez-vous encore quatre sur la photo de fin d’études dans trois ans ?",
+    academyText: "La radio du lycée a fait une chanson avec la sonnerie. Il manque tes trois dernières notes. Tu rejoins les autres au feu de camp ou tu tentes encore un panier à trois points ? Dans les mini-jeux, les quatre de la 407 affrontent cent adversaires.",
+    academyNote: "Chaque version a ses propres sauvegardes. Les versions Mac ne sont pas notariées par Apple.",
+    academyShots: ["Écran titre","Plan complet du campus","Tir à trois points","Chambre 407 contre 100","Trois temps au coin du feu"],
     storyTitle: "La flèche indique la droite. Je pars à gauche.",
     storyDetour: "Le doyen du village me supplie de filer au château, à l’est. Je hoche gravement la tête, je sors du village et je fonce à l’ouest. Je longe tous les murs, j’essaie toutes les portes et je me jette dans la première cascade venue. Deux fois, au cas où.",
     storyCoin: "Parfois, après dix minutes de détour, le coffre ne contient qu’une pièce d’or. J’adore ce petit tintement. C’est comme si la personne qui l’avait cachée il y a des années passait la main à travers l’écran pour me taper dans la mienne.",
@@ -110,9 +118,11 @@ const languages = {
     listen: "声を聴き比べる",
     iosNote: "一部の国と地域で、iPhone・iPad 版を無料で配信中。",
     kuakuaText: "一日中ごろごろしてた？「一歩も動かず、じっとしてる選手権で金メダル！」70のシーンと5種類の声から選んで、5,500通りのほめ言葉を聴いてみよう。大切な人にも、がんばった自分にも。",
-    academyDemo: "体験版 · 校内チェイス",
+    academyDemo: "体験版 · 放課後の手紙",
     academyOffline: "オフライン版 HTML",
-    academyText: "母さんからの200元と407号室のカードキー。新しいルームメイト3人と初めての記念撮影。3年後の卒業写真にも、4人そろって写っているかな？",
+    academyText: "放送部から手紙が届いた。下校のチャイムで作った曲の、最後の三拍を手伝ってほしいんだって。焚き火を囲みに行く？ その前に、もう一本スリーを狙う？ ミニゲームでは407号室の4人で100人に挑める。",
+    academyNote: "セーブデータは各版で別々です。Mac版はどちらもAppleの公証を受けていません。",
+    academyShots: ["タイトル画面","学校全体のマップ","スリーポイントシュート","407号室の4人対100人","焚き火の三拍"],
     storyTitle: "矢印は右。僕は左へ。",
     storyDetour: "村長に「勇者よ、急いで東の城へ！」と頼まれたら、神妙な顔でうなずきます。村を出たら西へ直行。壁沿いに歩いて、扉は全部開けてみる。滝を見つけたら、もちろん突っ込みます。念のため二回。",
     storyCoin: "10分も遠回りして、宝箱の中身は金貨がたったの一枚。それでも、あの「チャリン」がうれしいんです。何年も前にそこに金貨を隠した人と、画面越しにハイタッチしたような気分になります。",
@@ -134,9 +144,11 @@ const languages = {
     listen: "목소리 미리 듣기",
     iosNote: "일부 국가 및 지역에서 iPhone과 iPad로 무료로 이용할 수 있어요.",
     kuakuaText: "하루 종일 소파에 누워 있었나요? “한 발짝도 안 움직이고 가만히 있기 대회에서 금메달을 땄어요!” 상황 70가지와 목소리 5가지 중에서 골라 칭찬을 들어 보세요. 소중한 사람과 나를 위한 칭찬 5,500개가 기다려요.",
-    academyDemo: "체험판 · 교내 추격전",
+    academyDemo: "체험판 · 방과 후 편지",
     academyOffline: "오프라인 HTML",
-    academyText: "엄마가 주신 200위안과 407호 카드 키. 새 룸메이트 세 명과 찍은 첫 사진. 3년 뒤 졸업 사진에도 넷이 함께 있을까?",
+    academyText: "방송부에서 하교 종소리로 곡을 만들었대. 마지막 세 박자를 같이 연주해 달라는데, 모닥불로 갈까, 3점 슛 한 번 더 던질까? 미니게임에선 407호 네 명이 힘을 합쳐 100명에게 도전할 수 있어.",
+    academyNote: "버전별로 따로 저장됩니다. 두 Mac 버전 모두 Apple 공증을 받지 않았습니다.",
+    academyShots: ["타이틀 화면","캠퍼스 전체 지도","3점 슛","407호 대 100명","모닥불 옆 세 박자"],
     storyTitle: "화살표는 오른쪽, 나는 왼쪽",
     storyDetour: "촌장님이 “용사여, 어서 동쪽 성으로 가시오!”라고 하면 진지하게 고개를 끄덕입니다. 그리고 마을을 나서자마자 서쪽으로 달려요. 벽을 따라 걷고 문은 하나하나 열어 봅니다. 폭포가 보이면 일단 뛰어들죠. 혹시 모르니 두 번.",
     storyCoin: "그렇게 10분을 돌아서 찾은 보물 상자에 금화 한 닢만 들어 있을 때도 있어요. 그래도 그 짤랑 소리가 참 좋아요. 오래전에 금화를 숨겨 둔 사람과 화면 너머로 하이파이브를 하는 기분이거든요.",
@@ -158,9 +170,11 @@ const languages = {
     listen: "Ouvir as vozes",
     iosNote: "Grátis para iPhone e iPad nas regiões onde o app está disponível.",
     kuakuaText: "Passou o dia todo no sofá? “Você ganhou ouro na prova de ficar parado sem dar um único passo!” Escolha entre 70 situações e cinco vozes para ouvir um dos 5.500 elogios. Pode ser para você ou para alguém que você ama.",
-    academyDemo: "Demo · Perseguição no campus",
+    academyDemo: "Demo · Correio da escola",
     academyOffline: "HTML offline",
-    academyText: "Duzentos yuans da sua mãe, o cartão do quarto 407 e uma foto com três novos colegas de quarto. Daqui a três anos, os quatro vão aparecer na foto de formatura?",
+    academyText: "A rádio da escola transformou o sinal da saída em música. Só falta você nas três últimas batidas. Vai até a fogueira ou tenta mais uma cesta de três? Nos minijogos, você e seus três colegas do quarto 407 encaram cem adversários.",
+    academyNote: "Cada versão salva o progresso separadamente. As versões para Mac não foram autenticadas pela Apple.",
+    academyShots: ["Tela inicial","Mapa do campus","Arremesso de três pontos","Quarto 407 contra 100","Três batidas à fogueira"],
     storyTitle: "A seta aponta para a direita. Eu vou para a esquerda.",
     storyDetour: "O ancião da aldeia pede que eu corra até o castelo a leste. Faço que sim com a cabeça, todo sério, saio da aldeia e corro para oeste. Vou rente a cada muro, tento abrir todas as portas e me jogo na primeira cachoeira. Duas vezes, por via das dúvidas.",
     storyCoin: "Às vezes dou uma volta de dez minutos e o baú só tem uma moeda de ouro. Adoro aquele barulhinho. É como se a pessoa que escondeu a moeda anos atrás estendesse a mão pela tela para bater aqui na minha.",
@@ -182,9 +196,11 @@ const languages = {
     listen: "Послушать голоса",
     iosNote: "Бесплатно для iPhone и iPad в поддерживаемых регионах.",
     kuakuaText: "Весь день на диване? «Золото на чемпионате по неподвижности! И ни одного шага!» Выбери одну из 70 ситуаций и один из пяти голосов. В игре 5 500 комплиментов для тебя и тех, кто тебе дорог.",
-    academyDemo: "Демо · Погоня в школе",
+    academyDemo: "Демо · После уроков",
     academyOffline: "HTML офлайн",
-    academyText: "Мама оставила тебе 200 юаней. В руках ключ от комнаты 407 и первое фото с тремя соседями. Через три года вы все четверо будете на выпускном снимке?",
+    academyText: "На школьном радио из звонка сделали песню. Тебя зовут к костру сыграть последние три ноты. Пойдёшь сразу или сначала бросишь ещё один трёхочковый? В мини-играх можно собрать всех четверых из комнаты 407 и бросить вызов целой сотне соперников.",
+    academyNote: "У каждой версии свои сохранения. Версии для Mac не прошли нотариальную проверку Apple.",
+    academyShots: ["Титульный экран","Карта всей школы","Трёхочковый бросок","Комната 407 против 100","Три ноты у костра"],
     storyTitle: "Стрелка направо, а я налево",
     storyDetour: "Староста умоляет меня поспешить в замок на востоке. Я с серьёзным видом киваю, выхожу из деревни и бегу на запад. Проверяю каждую стену, дёргаю все двери и с разбегу ныряю в первый же водопад. На всякий случай дважды.",
     storyCoin: "Иной раз после десяти минут блужданий в сундуке оказывается всего одна золотая монетка. Как же я люблю этот звон! Словно человек, который давным-давно спрятал там монетку, протянул руку сквозь экран, чтобы дать мне пять.",
@@ -210,9 +226,11 @@ const languages = {
     iosNote: "iPhone 和 iPad 版免费下载。中国大陆商店暂未上架，可直接在线试玩。",
     kuakuaText: "躺了一整天？「恭喜你以零步优势，拿下本届静止组冠军！」从 70 个场景里挑一个，让漏电机器人念给你听。5 种声音，5,500 句夸夸，送给在乎的人，也留一句给自己。",
     academy: "不良学院",
-    academyDemo: "试玩版 · 校园追逐",
+    academyDemo: "试玩版 · 放学来信",
     academyOffline: "离线网页版",
-    academyText: "开学第一天，兜里有妈妈留下的 200 元，手里是 407 的寝室卡。你和三位室友拍下了第一张合照。三年后，毕业照里还会是你们四个吗？",
+    academyText: "广播站把放学铃改成了一首歌，来信邀你到营火旁补上最后三拍。现在就去，还是再投一个三分？想痛快打一场？去小游戏叫上 407 的三个室友，试试四个人能不能打赢一百人。",
+    academyNote: "各版本独立存档。Mac 版未经 Apple 公证。",
+    academyShots: ["游戏标题","全校地图","三分跳投","407 寝室对战 100 人","营火旁的三拍"],
     storyTitle: "路牌指右，我偏要往左",
     storyDetour: "我打游戏有个毛病。村长说「勇者，快去东边的城堡！」我答应得好好的，一出村就往西跑。沿着墙根蹭一圈，每扇门都推一推。看见瀑布？那还用问，当然得往里撞两下。",
     storyCoin: "有时候，绕了十分钟，宝箱里就一枚金币。可听见那声「叮」，我还是特别开心。好像隔了好多年，那个把金币藏在这儿的人，穿过屏幕跟我击了个掌。",
@@ -279,7 +297,7 @@ function play(e) {
   e.preventDefault()
   const link = e.currentTarget
   openDialog('video',link.closest('article').querySelector('h3').textContent)
-  video.poster = link.querySelector('img').src
+  video.poster = (link.dataset.film==='academy' ? $('#featured img') : link.querySelector('img')).src
   video.src = link.href
   video.play().catch(()=>{video.controls=true})
 }
@@ -289,18 +307,24 @@ $('#wechat').onclick=e=>{
   e.preventDefault()
   openDialog('figure',$('#wechat').textContent)
 }
-const stills = [1,2,3,4].map(n=>'assets/academy-'+n+'.webp')
+const stills = t.academyShots.map((_,i) =>
+  'assets/academy-' + (lang==='zh' ? '' : lang+'-') + (i+1) + '.webp?v=letters')
+const cover = new Image(1280,720)
+cover.loading = 'lazy'
+$('#featured').prepend(cover)
+const shotLabel = i => $('#academy h3').textContent + ' · ' + t.academyShots[i]
 const portraitUrl = $('.print').href
 let selected = 0, active = 0, slides = []
 function feature(i) {
   selected = i
-  $('#featured img').src = $('#featured').href = stills[i]
+  cover.src = $('#featured').href = stills[i]
+  cover.alt = shotLabel(i)
   all('#stills button').forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)))
 }
 stills.forEach((src,i)=>{
   const b=document.createElement('button'), img = new Image()
   img.src = src
-  img.alt = $('#academy h3').textContent + ' · 0'+(i+1)
+  img.alt = shotLabel(i)
   img.loading = 'lazy'
   b.append(img)
   b.onclick=()=>feature(i)
@@ -310,7 +334,7 @@ feature(0)
 function slide(i) {
   active = (i+slides.length)%slides.length
   $('#large').src = slides[active]
-  $('#large').alt = slides.length === 1 ? 'watson' : $('#caption').textContent+' · '+(active+1)
+  $('#large').alt = slides.length === 1 ? 'watson' : shotLabel(active)
   $('output').textContent = (active+1)+' / '+slides.length
 }
 all('[data-gallery]').forEach(a=>{
