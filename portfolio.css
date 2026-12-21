@@ -41,7 +41,8 @@ h1 img{width:min(87%,452px);margin:9px 0 24px}
 .intro{margin:18px 0 28px;max-width:min(95%,520px);color:#d5d5e7;text-wrap:pretty}
 .intro a{display:inline-block;color:#ffac86;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffac8688;font-weight:700}
 .intro a:hover{color:#fff2d9;text-decoration-color:currentColor}
-.ctas{display:flex}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.apps-link{display:none}
 .button{font-size:16px;justify-content:center;gap:10px;font-weight:700;padding:0 22px;min-height:50px;border-radius:9px;transition:transform .18s,background .18s}
 .button:hover{transform:translateY(-3px)}
 .button.main{background:var(--accent);color:#191526;box-shadow:inset 0 2px #ffb68d,0 4px #aa4b4e}
@@ -65,20 +66,15 @@ article{overflow:hidden;background:var(--panel);border:1px solid var(--border);b
 .category b{padding-inline:6px}
 .category span{color:#ffb087}
 .collection article+article .category span{color:#83dbc3}
-#kuakua{grid-column:1/-1;scroll-margin-top:24px}
+#apps article{scroll-margin-top:24px}
+#apps .links{margin-top:0}
 #kuakua .category span,#kuakua .watch svg{color:#ffda77}
 #kuakua .watch svg{font-size:18px}
-#kuakua .store{background:var(--text);color:var(--bg);box-shadow:0 4px #b6a796}
-#kuakua .store:hover{background:white}
-#kuakua .more-links{display:flex;gap:inherit;flex-wrap:wrap}
+.button.store{background:var(--text);color:var(--bg);box-shadow:0 4px #b6a796}
+.button.store:hover{background:white}
+#kuakua .more-links{display:flex;gap:inherit;flex-wrap:wrap;width:100%}
 #kuakua-ios{margin-top:15px;font-size:14px;color:var(--light);line-height:1.5}
-@media(min-width:821px){
- #kuakua{display:grid;grid-template-columns:1fr 1fr;align-items:center}
-}
-@media(min-width:821px) and (max-width:1279px){
- #kuakua .art{margin:20px 0 20px 20px;border-radius:10px}
-}
-@media(max-width:500px), (min-width:821px) and (max-width:1040px){
+@media(max-width:500px), (min-width:721px) and (max-width:1040px){
  #kuakua .watch{bottom:8px;right:9px;gap:6px;padding:6px 9px;font-size:12px}
  #kuakua .watch svg{font-size:15px}
 }
@@ -206,6 +202,7 @@ figcaption{font-size:15px;margin-top:12px;line-height:1.5}
 }
 @media(max-width:620px){
  nav{display:none}
+ .apps-link{display:flex;padding-inline:12px;border:1px solid #ffffff50;background:var(--panel)}
  .bar{min-height:60px}
  .profile{margin-left:auto}
  #language{padding-left:10px;min-height:32px;gap:7px}
