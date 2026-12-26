@@ -98,7 +98,17 @@ h3 svg{font-size:18px;color:var(--dim)}
 .academy .packages{border-top:1px solid var(--border);padding-top:10px;margin-top:24px}
 .academy .packages .links{gap:0 18px;font-size:14px}
 .academy .packages p{color:var(--light);font-size:13px;line-height:1.5;margin-top:3px;text-wrap:pretty}
+.academy .packages small{font-size:12px;font-weight:500;color:var(--light);white-space:nowrap;font-variant-numeric:tabular-nums}
+.academy .packages .arch{white-space:nowrap}
+@media(max-width:500px),(min-width:821px) and (max-width:940px){
+ .academy .packages .links a{width:100%;justify-content:space-between;white-space:normal;line-height:1.45}
+}
 .academy .gallery{min-width:0}
+.academy .edition{align-self:stretch}
+.academy .edition time{margin-left:auto;letter-spacing:0;font:500 12px monospace;color:var(--dim)}
+@media(max-width:380px){
+ .academy .edition time{display:none}
+}
 .edition{align-self:flex-start;gap:9px;font:700 14px/1.4 monospace;letter-spacing:.04em;color:#ffbf84}
 .edition i{width:8px;height:8px;background:#ff9a67;box-shadow:0 0 12px #ff643c99}
 #featured{border-radius:10px}

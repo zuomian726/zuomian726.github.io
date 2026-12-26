@@ -22,7 +22,7 @@ I’m an old-school programmer with a soft spot for retro games. I used to scour
 | --- | --- |
 | [After School · 放学以后](https://zuomian726.github.io/after-school/?lang=en) | Four years at Maplewood High. Who are you waiting for when the bell rings at three? [Get the demo](https://zuomian726.github.io/after-school/?lang=en#downloads) |
 | [Mengzi Story · 萌子物语](https://zuomian726.github.io/mengzi-story/?lang=en) | Eight stages, 24 friends, and a playground full of zombies. [Play in your browser](https://zuomian726.github.io/mengzi-story/play/) |
-| [Rotten Academy · 不良学院](https://zuomian726.github.io/#academy) | A letter from the school radio club, a last shot on the court and Room 407 against a hundred rivals. [Play now](https://zuomian726.github.io/rotten-academy/play/) · [Gameplay · 1:11](https://zuomian726.github.io/rotten-academy/after-class.mp4) · [Offline HTML and Mac downloads](https://zuomian726.github.io/#academy) · [试玩说明](rotten-academy/README.md) |
+| [Rotten Academy · 不良学院](https://zuomian726.github.io/#academy) | Win an eraser duel in class to boost your combos. Try 10 minigames across 50 levels, including Room 407 vs 100. [Play now](https://zuomian726.github.io/rotten-academy/play/) · [Gameplay · 1:01](https://zuomian726.github.io/rotten-academy/after-class.mp4?v=20261226) · [Offline HTML and Mac downloads](https://zuomian726.github.io/#academy) · [试玩说明](rotten-academy/README.md) |
 
 ## [App Store](https://zuomian726.github.io/#apps)
 
