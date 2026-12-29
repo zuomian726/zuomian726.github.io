@@ -28,5 +28,6 @@ I’m an old-school programmer with a soft spot for retro games. I used to scour
 
 | App | Download and explore |
 | --- | --- |
+| [Marathon Legends · 传奇马拉松](https://zuomian726.github.io/#marathon-legends) | Draft behind the pack, time your move and sprint for a new personal best. [Screenshots](https://zuomian726.github.io/#marathon-legends) · [US App Store](https://apps.apple.com/us/app/marathon-legends/id6852524616) · [Support & privacy](https://zuomian726.github.io/run-world/en-US/) |
 | [KuaKua · 夸夸有理！](https://zuomian726.github.io/kuakua-youli/) | 5,500 compliments in Mandarin for yourself or someone you love. [iOS downloads & QR codes](https://zuomian726.github.io/kuakua-youli/ios/?lang=en) · [US App Store](https://apps.apple.com/us/app/kuakua-mandarin-compliments/id6847389127) · [Try five voices](https://zuomian726.github.io/kuakua-youli/#try) · [Play in your browser](https://zuomian726.github.io/kuakua-youli/play/) · [GitHub](https://github.com/zuomian726/kuakua-youli) |
 | [Record Shelf · 唱片架](https://zuomian726.github.io/#record-shelf) | Flip through your albums and switch between vinyl, cassette and CD mid-song. [US App Store](https://apps.apple.com/us/app/record-shelf-vinyl-cd-tape/id6849509167) · [Support & privacy](https://zuomian726.github.io/record-shelf/?lang=en) |

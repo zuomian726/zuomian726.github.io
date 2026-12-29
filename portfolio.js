@@ -19,6 +19,11 @@ const languages = {
     support: "Support & privacy",
     iosNote: "Free for iPhone and iPad in supported regions.",
     kuakuaText: "Spent all day on the couch? “You just took gold in competitive lounging!” Choose from 70 situations and five voices to hear one of 5,500 compliments for yourself or someone you love.",
+    marathonType: "Marathon sim",
+    marathonStore: "US App Store",
+    marathonUrl: "https://apps.apple.com/us/app/marathon-legends/id6852524616",
+    marathonText: "Two kilometres to go. The runner ahead picks up the pace. Stay in their slipstream or swing wide and hit four beats in a row to surge past? Pick your next start line from 2,113 races and chase a new personal best.",
+    marathonShots: ["Running with the pack in Wuxi","At the starting line","Worldwide race calendar","Wuxi course map","Race day outfits"],
     academyDemo: "Playable demo · Desk games",
     academyOffline: "Offline HTML",
     academyText: "Sit next to Jie and win a game of Eraser Flick. For the rest of the day, every combo you finish restores extra stamina. Just here for a quick round? Try 10 minigames across 50 levels, from flicking bottle caps to taking on 100 rivals with your three roommates.",
@@ -50,6 +55,11 @@ const languages = {
     support: "Hilfe & Datenschutz",
     iosNote: "In unterstützten Regionen kostenlos für iPhone und iPad.",
     kuakuaText: "Den ganzen Tag auf dem Sofa verbracht? „Gold im Stillhalten, und das mit null Schritten!“ Wähle aus 70 Situationen und fünf Stimmen und hör dir eines von 5.500 Komplimenten an. Für dich oder für jemanden, den du magst.",
+    marathonType: "Marathonsimulation",
+    marathonStore: "App Store",
+    marathonUrl: "https://apps.apple.com/de/app/%E4%BC%A0%E5%A5%87%E9%A9%AC%E6%8B%89%E6%9D%BE/id6852524616",
+    marathonText: "Noch zwei Kilometer. Vor dir zieht das Tempo an. Bleibst du im Windschatten oder scherst du aus und triffst vier Beats in Folge, um vorbeizuziehen? Such dir eines von 2.113 Rennen aus und knacke deine Bestzeit.",
+    marathonShots: ["Im Läuferfeld in Wuxi","Am Start","Weltweiter Rennkalender","Streckenkarte von Wuxi","Laufoutfits"],
     academyDemo: "Demo · Pausenspiele",
     academyOffline: "Offline-HTML",
     academyText: "Setz dich zu Jie und gewinne beim Radierkick. Dann holst du dir heute mit jeder vollen Kombo mehr Ausdauer zurück. In 10 Minispielen mit 50 Leveln schnippst du Kronkorken oder trittst mit den drei anderen aus Zimmer 407 gegen 100 Gegner an.",
@@ -81,6 +91,11 @@ const languages = {
     support: "Ayuda y privacidad",
     iosNote: "Gratis para iPhone y iPad en las regiones disponibles.",
     kuakuaText: "¿Todo el día en el sofá? «¡Medalla de oro en la final de inmovilidad, sin dar un solo paso!» Elige entre 70 situaciones y cinco voces para escuchar uno de los 5500 cumplidos. Dedícaselo a alguien que quieras o guárdatelo para ti.",
+    marathonType: "Simulador de maratón",
+    marathonStore: "App Store",
+    marathonUrl: "https://apps.apple.com/es/app/%E4%BC%A0%E5%A5%87%E9%A9%AC%E6%8B%89%E6%9D%BE/id6852524616",
+    marathonText: "Quedan dos kilómetros. Quien va delante acelera. ¿Sigues a su rebufo o te abres y marcas cuatro pulsos seguidos para adelantar? Elige entre 2.113 carreras y bate tu mejor marca.",
+    marathonShots: ["En el pelotón de Wuxi","En la línea de salida","Calendario mundial de carreras","Recorrido de Wuxi","Equipación para la carrera"],
     academyDemo: "Demo · Juegos de aula",
     academyOffline: "HTML sin conexión",
     academyText: "Siéntate con Jie y gana una partida lanzando gomas de borrar. Hasta que acabe el día, recuperarás más energía al terminar cada combo. Hay 10 minijuegos con 50 niveles, desde un duelo de chapas hasta un combate de los cuatro de la 407 contra 100 rivales.",
@@ -112,6 +127,11 @@ const languages = {
     support: "Aide et confidentialité",
     iosNote: "Gratuit sur iPhone et iPad dans les régions où l’app est disponible.",
     kuakuaText: "Toute la journée sur le canapé ? « Médaille d’or de l’immobilité, sans faire un seul pas ! » Choisis parmi 70 situations et cinq voix pour écouter l’un des 5 500 compliments, pour toi ou pour quelqu’un que tu aimes.",
+    marathonType: "Simulation de marathon",
+    marathonStore: "App Store",
+    marathonUrl: "https://apps.apple.com/fr/app/%E4%BC%A0%E5%A5%87%E9%A9%AC%E6%8B%89%E6%9D%BE/id6852524616",
+    marathonText: "Encore deux kilomètres. Devant toi, le rythme s’accélère. Tu restes à l’abri du vent ou tu te décales pour doubler en tapant quatre fois en rythme ? Choisis parmi 2 113 courses et tente de battre ton record.",
+    marathonShots: ["Dans le peloton à Wuxi","Sur la ligne de départ","Calendrier des courses dans le monde","Parcours de Wuxi","Tenues de course"],
     academyDemo: "Démo · Jeux de classe",
     academyOffline: "HTML hors ligne",
     academyText: "Assieds-toi à côté de Jie et gagne au lancer de gomme. Chaque combo terminé te rendra plus d’endurance pour la journée. Envie d’une partie rapide ? Essaie les 10 mini-jeux et leurs 50 niveaux, du duel de capsules au combat à quatre contre 100.",
@@ -143,6 +163,11 @@ const languages = {
     support: "サポートとプライバシー",
     iosNote: "一部の国と地域で、iPhone・iPad 版を無料で配信中。",
     kuakuaText: "一日中ごろごろしてた？「一歩も動かず、じっとしてる選手権で金メダル！」70のシーンと5種類の声から選んで、5,500通りのほめ言葉を聴いてみよう。大切な人にも、がんばった自分にも。",
+    marathonType: "マラソンシミュレーション",
+    marathonStore: "App Store",
+    marathonUrl: "https://apps.apple.com/jp/app/marathon-legends/id6852524616",
+    marathonText: "残り2キロ。目の前のランナーがペースを上げた。後ろについて風を避ける？ それとも横に出て、リズムに合わせて4回タップして抜き去る？ 世界の2,113大会から次のレースを選び、自己ベストに挑もう。",
+    marathonShots: ["無錫の集団走","スタートライン","世界の大会カレンダー","無錫のコースマップ","レース用のコーデ"],
     academyDemo: "体験版 · 机上チャレンジ",
     academyOffline: "オフライン版 HTML",
     academyText: "今日は誰の隣に座る？ 授業中に消しゴム弾きで勝つと、その日はコンボを決めるたびにスタミナが多めに回復する。机の上でキャップを弾く対決から、407号室の4人で100人に挑む大乱闘まで、ミニゲームは全10種、50ステージ。",
@@ -174,6 +199,11 @@ const languages = {
     support: "도움말 및 개인정보 보호",
     iosNote: "일부 국가 및 지역에서 iPhone과 iPad로 무료로 이용할 수 있어요.",
     kuakuaText: "하루 종일 소파에 누워 있었나요? “한 발짝도 안 움직이고 가만히 있기 대회에서 금메달을 땄어요!” 상황 70가지와 목소리 5가지 중에서 골라 칭찬을 들어 보세요. 소중한 사람과 나를 위한 칭찬 5,500개가 기다려요.",
+    marathonType: "마라톤 시뮬레이션",
+    marathonStore: "App Store",
+    marathonUrl: "https://apps.apple.com/kr/app/%E4%BC%A0%E5%A5%87%E9%A9%AC%E6%8B%89%E6%9D%BE/id6852524616",
+    marathonText: "결승선까지 2km. 앞선 주자가 속도를 올립니다. 뒤에서 바람을 피할까요? 옆으로 빠져나와 네 박자를 연속으로 맞추며 추월할까요? 전 세계 2,113개 대회 중 다음 레이스를 골라 개인 최고 기록에 도전하세요.",
+    marathonShots: ["우시에서 무리와 함께 달리기","출발선","세계 대회 일정","우시 코스 지도","레이스 복장"],
     academyDemo: "체험판 · 짝꿍 도전",
     academyOffline: "오프라인 HTML",
     academyText: "오늘은 누구 옆에 앉을까? 수업 중 지우개 튕기기에서 이기면 그날은 연속기를 마칠 때마다 체력이 더 회복돼요. 책상 위 병뚜껑 대결부터 407호 네 명이 100명과 맞붙는 난투까지, 미니게임 10종과 50개 스테이지에 도전해 보세요.",
@@ -205,6 +235,11 @@ const languages = {
     support: "Ajuda e privacidade",
     iosNote: "Grátis para iPhone e iPad nas regiões onde o app está disponível.",
     kuakuaText: "Passou o dia todo no sofá? “Você ganhou ouro na prova de ficar parado sem dar um único passo!” Escolha entre 70 situações e cinco vozes para ouvir um dos 5.500 elogios. Pode ser para você ou para alguém que você ama.",
+    marathonType: "Simulador de maratona",
+    marathonStore: "App Store",
+    marathonUrl: "https://apps.apple.com/br/app/%E4%BC%A0%E5%A5%87%E9%A9%AC%E6%8B%89%E6%9D%BE/id6852524616",
+    marathonText: "Faltam dois quilômetros. Quem está na frente acelera. Você fica no vácuo ou vai pelo lado e acerta quatro batidas seguidas para ultrapassar? Escolha entre 2.113 provas e tente bater seu recorde pessoal.",
+    marathonShots: ["No pelotão em Wuxi","Na linha de largada","Calendário mundial de provas","Mapa do percurso de Wuxi","Roupas de corrida"],
     academyDemo: "Demo · Jogos de sala",
     academyOffline: "HTML offline",
     academyText: "Sente ao lado de Jie e vença uma partida de arremesso de borracha. Até o fim do dia, cada combo completo recupera mais fôlego. Quer uma partida rápida? São 10 minijogos e 50 fases, do duelo de tampinhas à briga dos quatro do quarto 407 contra 100 rivais.",
@@ -236,6 +271,11 @@ const languages = {
     support: "Помощь и конфиденциальность",
     iosNote: "Бесплатно для iPhone и iPad в поддерживаемых регионах.",
     kuakuaText: "Весь день на диване? «Золото на чемпионате по неподвижности! И ни одного шага!» Выбери одну из 70 ситуаций и один из пяти голосов. В игре 5 500 комплиментов для тебя и тех, кто тебе дорог.",
+    marathonType: "Симулятор марафона",
+    marathonStore: "App Store",
+    marathonUrl: "https://apps.apple.com/ru/app/%E4%BC%A0%E5%A5%87%E9%A9%AC%E6%8B%89%E6%9D%BE/id6852524616",
+    marathonText: "До финиша два километра. Соперник впереди ускоряется. Укрыться за ним от ветра или выйти в сторону и попасть в ритм четыре раза подряд, чтобы обогнать? Выбери один из 2 113 забегов и побей личный рекорд.",
+    marathonShots: ["В группе бегунов в Уси","На старте","Календарь забегов по всему миру","Карта трассы в Уси","Экипировка для забега"],
     academyDemo: "Демо · За партой",
     academyOffline: "HTML офлайн",
     academyText: "С кем сесть за парту? Выиграй в щелчки ластиком, и до конца дня каждое завершённое комбо будет возвращать больше сил. В меню 10 мини-игр и 50 уровней. Можно сыграть в крышки или вчетвером из комнаты 407 выйти против сотни соперников.",
@@ -272,6 +312,12 @@ const languages = {
     iosNote: "iPhone 和 iPad 版免费下载。中国大陆商店暂未上架，可直接在线试玩。",
     kuakuaText: "躺了一整天？「恭喜你以零步优势，拿下本届静止组冠军！」从 70 个场景里挑一个，让漏电机器人念给你听。5 种声音，5,500 句夸夸，送给在乎的人，也留一句给自己。",
     academy: "不良学院",
+    marathon: "传奇马拉松",
+    marathonType: "马拉松模拟",
+    marathonStore: "港区 App Store",
+    marathonUrl: "https://apps.apple.com/hk/app/%E5%82%B3%E5%A5%87%E9%A6%AC%E6%8B%89%E6%9D%BE/id6852524616",
+    marathonText: "还剩两公里，前面的选手突然提速了。跟在他身后避风，还是从外侧切出去，连中四拍反超？从全球 2,113 场赛事里挑一站，练配速、换跑鞋，挑战个人纪录。",
+    marathonShots: ["在无锡的樱花大道上跟跑","站上起跑线","全球赛事日历","无锡马拉松赛道图","挑选比赛造型"],
     academyDemo: "试玩版 · 同桌挑战",
     academyOffline: "离线网页版",
     academyText: "今天和谁坐？跟阿杰弹橡皮赢一局，今天每套连招收尾都多回 6 点体力。「小游戏」有 10 项、50 关，从课桌上弹瓶盖到 407 四人迎战百人。",
@@ -294,7 +340,7 @@ const lang = [new URLSearchParams(location.search).get('lang'), 'en']
   .find(l => Object.hasOwn(languages,l))
 const t = languages[lang]
 {
-  const copy = {school:'After School',mengzi:'Mengzi Story',kuakua:'KuaKua',academy:'Rotten Academy',...t}
+  const copy = {school:'After School',mengzi:'Mengzi Story',kuakua:'KuaKua',academy:'Rotten Academy',marathon:'Marathon Legends',...t}
   labels.forEach((key,i) => { copy[key] = t.menu[i] })
   all('[data-key]').forEach(node => { if (copy[node.dataset.key]) node.textContent = copy[node.dataset.key] })
   document.documentElement.lang = lang==='zh'?'zh-CN':lang
@@ -307,6 +353,12 @@ all('[data-dest]').forEach(a=>{
   href.searchParams.set('lang', ['school','ios','record'].includes(a.dataset.dest) && lang !== 'zh' ? 'en' : lang)
   a.href = href
 })
+
+all('.race-store').forEach(a => { a.href = t.marathonUrl })
+const raceLocale = lang==='zh' ? 'zh-Hans' : lang==='ja' ? 'ja' : 'en-US'
+$('#marathon-help').href = '/run-world/' + (lang==='zh' ? '' : raceLocale+'/')
+$('#marathon-help').hreflang = raceLocale
+$('#marathon-region').hidden = lang !== 'zh'
 
 $('#language span').textContent = t.name
 for (const [code,language] of Object.entries(languages)) {
@@ -353,53 +405,68 @@ $('#wechat').onclick=e=>{
   e.preventDefault()
   openDialog('figure',$('#wechat').textContent)
 }
-const stills = t.academyShots.map((_,i) =>
-  'assets/academy-' + (lang==='zh' ? '' : lang+'-') + (i+1) + '.webp?v=20261226')
-const cover = new Image(1280,720)
-cover.loading = 'lazy'
-$('#featured').prepend(cover)
-const shotLabel = i => $('#academy h3').textContent + ' · ' + t.academyShots[i]
-const portraitUrl = $('.print').href
-let selected = 0, active = 0, slides = []
-function feature(i) {
-  selected = i
-  cover.src = $('#featured').href = stills[i]
-  cover.alt = shotLabel(i)
-  all('#stills button').forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)))
+function makeGallery(name, shots, width, height) {
+  const link = $('.gallery a[data-gallery="'+name+'"]')
+  const title = link.closest('article').querySelector('h3').textContent
+  const row = link.parentNode.querySelector('.stills')
+  const cover = new Image(width,height)
+  cover.loading = 'lazy'
+  link.prepend(cover)
+  const gallery = { shots, selected:0, select }
+  function select(i) {
+    gallery.selected = i
+    cover.src = link.href = shots[i].src
+    cover.alt = shots[i].label
+    Array.from(row.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)))
+  }
+  shots.forEach((shot,i)=>{
+    shot.label = title + ' · ' + shot.caption
+    const b=document.createElement('button'), img = new Image()
+    b.type = 'button'
+    b.title = shot.caption
+    img.loading = 'lazy'
+    img.src = shot.thumb || shot.src
+    img.alt = shot.label
+    b.append(img)
+    b.onclick=()=>select(i)
+    row.append(b)
+  })
+  select(0)
+  return gallery
 }
-stills.forEach((src,i)=>{
-  const b=document.createElement('button'), img = new Image()
-  img.src = src
-  img.alt = shotLabel(i)
-  b.title = t.academyShots[i]
-  img.loading = 'lazy'
-  b.append(img)
-  b.onclick=()=>feature(i)
-  $('#stills').append(b)
-})
-feature(0)
+const raceImages = ['run','cover','world','map','closet']
+const galleries = {
+  academy: makeGallery('academy', t.academyShots.map((caption,i)=>({
+    caption, src:'assets/academy-' + (lang==='zh' ? '' : lang+'-') + (i+1) + '.webp?v=20261226'
+  })),1280,720),
+  marathon: makeGallery('marathon', t.marathonShots.map((caption,i)=>{
+    const base = 'assets/marathon/' + raceLocale + '-' + raceImages[i]
+    return {caption,src:base+'.webp',thumb:base+'-small.webp'}
+  }),1748,804),
+  portrait: {selected:0, shots:[{src:$('.print').href,label:'watson'}]}
+}
+let gallery, active = 0
 function slide(i) {
-  active = (i+slides.length)%slides.length
-  $('#large').src = slides[active]
-  $('#large').alt = slides.length === 1 ? 'watson' : shotLabel(active)
-  if (slides === stills) $('#caption').textContent = shotLabel(active)
-  $('output').textContent = (active+1)+' / '+slides.length
+  const {shots} = gallery
+  active = (i+shots.length)%shots.length
+  $('#large').src = shots[active].src
+  $('#large').alt = $('#caption').textContent = shots[active].label
+  $('#lightbox output').textContent = (active+1)+' / '+shots.length
 }
 all('[data-gallery]').forEach(a=>{
   a.onclick=e=>{
     if(!intercept(e))return
     e.preventDefault()
-    const academy=a.dataset.gallery==='academy'
-    slides = academy ? stills : [portraitUrl]
-    $('.paging').hidden = !academy
-    openDialog('#lightbox',academy ? $('#academy h3').textContent : 'watson')
-    slide(academy ? selected : 0)
+    gallery = galleries[a.dataset.gallery]
+    $('.paging').hidden = gallery.shots.length < 2
+    slide(gallery.selected)
+    openDialog('#lightbox',gallery.shots[active].label)
   }
 })
 $('#prev').onclick=()=>slide(active-1)
 $('#next').onclick=()=>slide(active+1)
 dialog.onkeydown=e=>{
-  if($('#lightbox').hidden || slides.length < 2)return
+  if($('#lightbox').hidden || gallery.shots.length < 2)return
   if(e.key==='ArrowLeft')slide(active-1)
   if(e.key==='ArrowRight')slide(active+1)
 }
@@ -415,5 +482,5 @@ dialog.onclose=()=>{
   video.pause()
   video.removeAttribute('src')
   video.load()
-  if(!$('#lightbox').hidden && slides===stills)feature(active)
+  if(!$('#lightbox').hidden)gallery.select?.(active)
 }
